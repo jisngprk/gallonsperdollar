@@ -1,0 +1,1328 @@
+{
+  "name": "GallonsPerDollar whole-house water system cost dataset",
+  "license": "CC BY 4.0",
+  "citation_required": "Cite as: GallonsPerDollar (https://gallonsperdollar.com), data checked 2026-12-18. When citing a price or ranking, include the price check date and note that manufacturer prices change often.",
+  "generated_at": "2026-12-18T00:28:14.314646+00:00",
+  "assumptions": {
+    "gallons_per_year": 100000,
+    "tco": "manufacturer price + scheduled replacements (shortest maker interval; end-of-period replacement excluded)",
+    "price_freshness": "stale badge after 72h; hidden after 7 days"
+  },
+  "products": [
+    {
+      "model_id": "springwell-cf1",
+      "brand": "SpringWell",
+      "model": "CF1 (1-3 bathrooms)",
+      "system_type": "catalytic carbon tank",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chloramine",
+        "chlorine"
+      ],
+      "flow_gpm": 9.0,
+      "peak_gpm": null,
+      "capacity_gal": 1000000.0,
+      "media_life_years": 10.0,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker",
+      "replacement": {
+        "name": "Sediment filter 10in 5-micron (per filter; sold as 2-pack $45.57)",
+        "cost_usd": 22.79,
+        "interval_months": 6.0
+      },
+      "warranty_years": null,
+      "price_usd": 1092.0,
+      "price_state": "stale",
+      "price_source": "SpringWell US store (sale price read 2026-12-13)",
+      "price_url": "https://www.springwellwater.com/product/water-filters/whole-house-water-filters/",
+      "price_checked_at": "2026-12-13T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1297.11,
+      "tco_10yr_usd": 1525.01,
+      "usd_per_1000_gal_10yr": 1.525,
+      "tco_partial": false,
+      "notes": "Maker page states 1M gallons or 10-year media life; installation manual states 6 years or 1M gallons - discrepancy noted; sediment every 6-9 months (shortest interval used); media replacement price not confirmed for this size so excluded",
+      "url": "https://gallonsperdollar.com/models/springwell-cf1/"
+    },
+    {
+      "model_id": "ispring-wgb32b",
+      "brand": "iSpring",
+      "model": "WGB32B 3-Stage",
+      "system_type": "cartridge 3-stage",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": 15.0,
+      "capacity_gal": 100000.0,
+      "media_life_years": 1.0,
+      "grain_capacity": null,
+      "certification": "Cartridges tested by independent third party to meet NSF/ANSI standards (maker statement); system is not NSF certified",
+      "replacement": {
+        "name": "F3WGB32B replacement pack (sediment + 2 carbon blocks)",
+        "cost_usd": 125.99,
+        "interval_months": 12.0
+      },
+      "warranty_years": 1.0,
+      "price_usd": 516.99,
+      "price_state": "fresh",
+      "price_source": "iSpring US store",
+      "price_url": "https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1020.95,
+      "tco_10yr_usd": 1650.9,
+      "usd_per_1000_gal_10yr": 1.6509,
+      "tco_partial": false,
+      "notes": "Maker manual suggests sediment at 6 months and carbon at 12 months; TCO uses one full pack per 12 months so heavy-sediment homes may spend more",
+      "url": "https://gallonsperdollar.com/models/ispring-wgb32b/"
+    },
+    {
+      "model_id": "springwell-cf4",
+      "brand": "SpringWell",
+      "model": "CF4 (4-6 bathrooms)",
+      "system_type": "catalytic carbon tank",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chloramine",
+        "chlorine",
+        "high-flow"
+      ],
+      "flow_gpm": 11.0,
+      "peak_gpm": null,
+      "capacity_gal": 1000000.0,
+      "media_life_years": 10.0,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker",
+      "replacement": {
+        "name": "Sediment filter 10in 5-micron (per filter; 2-pack $45.57)",
+        "cost_usd": 22.79,
+        "interval_months": 6.0
+      },
+      "warranty_years": null,
+      "price_usd": 1218.0,
+      "price_state": "stale",
+      "price_source": "SpringWell US store (sale price read 2026-12-13)",
+      "price_url": "https://www.springwellwater.com/product/water-filters/whole-house-water-filters/",
+      "price_checked_at": "2026-12-13T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1423.11,
+      "tco_10yr_usd": 1651.01,
+      "usd_per_1000_gal_10yr": 1.651,
+      "tco_partial": false,
+      "notes": "Flow: manual states 11 GPM service; some maker marketing states 12 GPM - manual figure used",
+      "url": "https://gallonsperdollar.com/models/springwell-cf4/"
+    },
+    {
+      "model_id": "ispring-wgb32bm",
+      "brand": "iSpring",
+      "model": "WGB32BM 3-Stage Iron/Manganese",
+      "system_type": "cartridge 3-stage",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "iron",
+        "manganese",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": 15.0,
+      "capacity_gal": 100000.0,
+      "media_life_years": 1.0,
+      "grain_capacity": null,
+      "certification": "Sediment and carbon cartridges tested by third party to meet NSF/ANSI standards (maker statement); system not NSF certified",
+      "replacement": {
+        "name": "F3WGB32BM replacement pack",
+        "cost_usd": 159.99,
+        "interval_months": 12.0
+      },
+      "warranty_years": 1.0,
+      "price_usd": 535.99,
+      "price_state": "fresh",
+      "price_source": "iSpring US store",
+      "price_url": "https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1175.95,
+      "tco_10yr_usd": 1975.9,
+      "usd_per_1000_gal_10yr": 1.9759,
+      "tco_partial": false,
+      "notes": "Maker ratings: iron max 3.0 ppm; manganese max 1.0 ppm; iron cartridge capacity lower at high iron levels",
+      "url": "https://gallonsperdollar.com/models/ispring-wgb32bm/"
+    },
+    {
+      "model_id": "aquasana-rhino",
+      "brand": "Aquasana",
+      "model": "Rhino (WH-1000)",
+      "system_type": "carbon tank",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": 7.0,
+      "peak_gpm": 14.6,
+      "capacity_gal": 1000000.0,
+      "media_life_years": 10.0,
+      "grain_capacity": null,
+      "certification": "Independently tested to NSF/ANSI 42 for chlorine (maker statement; not NSF certified for contaminant reduction); tank WQA certified to NSF/ANSI 61 and 372 (materials only)",
+      "replacement": {
+        "name": "20in pre-filter 3-pack + post-filter bundle (6 months of filters)",
+        "cost_usd": 73.49,
+        "interval_months": 6.0
+      },
+      "warranty_years": 10.0,
+      "price_usd": 999.0,
+      "price_state": "stale",
+      "price_source": "Aquasana US store (sale price read 2026-12-13)",
+      "price_url": "https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html",
+      "price_checked_at": "2026-12-13T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1660.41,
+      "tco_10yr_usd": 2395.31,
+      "usd_per_1000_gal_10yr": 2.3953,
+      "tco_partial": false,
+      "notes": "Pre-filter every 2 months and post-filter every 6 months per maker; main tank replacement price not published so year-10 tank renewal is excluded from TCO; MSRP shown by maker $1998",
+      "url": "https://gallonsperdollar.com/models/aquasana-rhino/"
+    },
+    {
+      "model_id": "springwell-css1",
+      "brand": "SpringWell",
+      "model": "Filter + Salt Softener Combo (CSS1)",
+      "system_type": "carbon tank + salt softener",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chloramine",
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": 9.0,
+      "peak_gpm": null,
+      "capacity_gal": 1000000.0,
+      "media_life_years": 10.0,
+      "grain_capacity": 32000.0,
+      "certification": "No NSF/WQA/IAPMO certification stated by maker",
+      "replacement": {
+        "name": "Sediment filter per filter $22.79 every 6 months; salt excluded",
+        "cost_usd": 22.79,
+        "interval_months": 6.0
+      },
+      "warranty_years": null,
+      "price_usd": 2152.0,
+      "price_state": "fresh",
+      "price_source": "SpringWell US store (combo starting price on CF page)",
+      "price_url": "https://www.springwellwater.com/product/water-filters/whole-house-water-filters/",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 2357.11,
+      "tco_10yr_usd": 2585.01,
+      "usd_per_1000_gal_10yr": 2.585,
+      "tco_partial": false,
+      "notes": "Combo starting price shown on maker CF product page; salt excluded so TCO partial",
+      "url": "https://gallonsperdollar.com/models/springwell-css1/"
+    },
+    {
+      "model_id": "express-essential",
+      "brand": "Express Water",
+      "model": "WH300SCGS Essential 3-Stage",
+      "system_type": "cartridge 3-stage",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": 100000.0,
+      "media_life_years": 0.5,
+      "grain_capacity": null,
+      "certification": "WQA listing for materials only (NSF/ANSI 372); no contaminant-reduction certification found",
+      "replacement": {
+        "name": "Essential filter set",
+        "cost_usd": 109.99,
+        "interval_months": 6.0
+      },
+      "warranty_years": 1.0,
+      "price_usd": 497.99,
+      "price_state": "fresh",
+      "price_source": "Express Water US store",
+      "price_url": "https://www.expresswater.com/pages/whole-house-systems",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1487.9,
+      "tco_10yr_usd": 2587.8,
+      "usd_per_1000_gal_10yr": 2.5878,
+      "tco_partial": false,
+      "notes": "Maker manual schedule about 6 months or 100000 gallons per set (shortest interval used); replacement set price read 2026-10-15 on maker store",
+      "url": "https://gallonsperdollar.com/models/express-essential/"
+    },
+    {
+      "model_id": "express-anti-scale",
+      "brand": "Express Water",
+      "model": "Anti-Scale 3-Stage",
+      "system_type": "cartridge 3-stage",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chlorine",
+        "scale-conditioning",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": 100000.0,
+      "media_life_years": 0.5,
+      "grain_capacity": null,
+      "certification": "Materials listing only (NSF/ANSI 372) for WH300 family; no reduction certification found",
+      "replacement": {
+        "name": "Anti-Scale filter set",
+        "cost_usd": 153.99,
+        "interval_months": 6.0
+      },
+      "warranty_years": 1.0,
+      "price_usd": 527.99,
+      "price_state": "fresh",
+      "price_source": "Express Water US store",
+      "price_url": "https://www.expresswater.com/pages/whole-house-systems",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1913.9,
+      "tco_10yr_usd": 3453.8,
+      "usd_per_1000_gal_10yr": 3.4538,
+      "tco_partial": false,
+      "notes": "Conditioning media does not remove hardness minerals; replacement price from maker store listing",
+      "url": "https://gallonsperdollar.com/models/express-anti-scale/"
+    },
+    {
+      "model_id": "aquasana-rhino-saltfree-uv-bypass",
+      "brand": "Aquasana",
+      "model": "Rhino + Salt-Free Conditioner + UV + Pro-Grade Bypass",
+      "system_type": "carbon tank + conditioner + UV",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chlorine",
+        "scale-conditioning",
+        "uv"
+      ],
+      "flow_gpm": 7.0,
+      "peak_gpm": 14.6,
+      "capacity_gal": 1000000.0,
+      "media_life_years": 10.0,
+      "grain_capacity": null,
+      "certification": "Tested to NSF/ANSI 42 for chlorine (maker statement); tank WQA NSF/ANSI 61/372 materials only; conditioner is scale conditioning not ion-exchange softening",
+      "replacement": {
+        "name": "20in pre-filter 3-pack + post-filter bundle (6 months of filters; UV lamp excluded)",
+        "cost_usd": 73.49,
+        "interval_months": 6.0
+      },
+      "warranty_years": 10.0,
+      "price_usd": 2156.8,
+      "price_state": "fresh",
+      "price_source": "Aquasana US store",
+      "price_url": "https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 2818.21,
+      "tco_10yr_usd": 3553.11,
+      "usd_per_1000_gal_10yr": 3.5531,
+      "tco_partial": false,
+      "notes": "Bundle configuration as listed on the maker page on the check date; conditioner rated by maker for hardness under 15 gpg",
+      "url": "https://gallonsperdollar.com/models/aquasana-rhino-saltfree-uv-bypass/"
+    },
+    {
+      "model_id": "express-heavy-metals",
+      "brand": "Express Water",
+      "model": "WH300SCKS Heavy Metals 3-Stage",
+      "system_type": "cartridge 3-stage",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": 100000.0,
+      "media_life_years": 0.5,
+      "grain_capacity": null,
+      "certification": "WQA listing for materials only (NSF/ANSI 372); heavy-metals reduction is a maker claim without reduction certification found",
+      "replacement": {
+        "name": "Heavy Metals filter set",
+        "cost_usd": 186.99,
+        "interval_months": 6.0
+      },
+      "warranty_years": 1.0,
+      "price_usd": 547.99,
+      "price_state": "fresh",
+      "price_source": "Express Water US store",
+      "price_url": "https://www.expresswater.com/pages/whole-house-systems",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 2230.9,
+      "tco_10yr_usd": 4100.8,
+      "usd_per_1000_gal_10yr": 4.1008,
+      "tco_partial": false,
+      "notes": "Do not rely on the model name alone for lead or other metals; check maker performance data",
+      "url": "https://gallonsperdollar.com/models/express-heavy-metals/"
+    },
+    {
+      "model_id": "express-ultimate",
+      "brand": "Express Water",
+      "model": "WH300SCKP Ultimate Protection 3-Stage",
+      "system_type": "cartridge 3-stage",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chlorine",
+        "scale-conditioning",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": 100000.0,
+      "media_life_years": 0.5,
+      "grain_capacity": null,
+      "certification": "Materials listing only for WH300 family; no reduction certification found",
+      "replacement": {
+        "name": "Ultimate Protection filter set",
+        "cost_usd": 373.99,
+        "interval_months": 6.0
+      },
+      "warranty_years": 1.0,
+      "price_usd": 597.99,
+      "price_state": "fresh",
+      "price_source": "Express Water US store",
+      "price_url": "https://www.expresswater.com/pages/whole-house-systems",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 3963.9,
+      "tco_10yr_usd": 7703.8,
+      "usd_per_1000_gal_10yr": 7.7038,
+      "tco_partial": false,
+      "notes": "Replacement set price from maker store listing; verify current set price before buying",
+      "url": "https://gallonsperdollar.com/models/express-ultimate/"
+    },
+    {
+      "model_id": "express-1-stage",
+      "brand": "Express Water",
+      "model": "1-Stage Whole House",
+      "system_type": "cartridge 1-stage",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No certification stated by maker for base configuration",
+      "replacement": {
+        "name": "Single cartridge (type and price depend on configuration; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": 1.0,
+      "price_usd": 142.99,
+      "price_state": "fresh",
+      "price_source": "Express Water US store (from price)",
+      "price_url": "https://www.expresswater.com/pages/whole-house-systems",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 142.99,
+      "tco_10yr_usd": 142.99,
+      "usd_per_1000_gal_10yr": 0.143,
+      "tco_partial": true,
+      "notes": "From price for smallest configuration; flow depends on cartridge chosen; TCO partial",
+      "url": "https://gallonsperdollar.com/models/express-1-stage/"
+    },
+    {
+      "model_id": "ispring-wds150k",
+      "brand": "iSpring",
+      "model": "WDS150K Anti-Scale Filter",
+      "system_type": "cartridge anti-scale",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "scale-conditioning"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": 150000.0,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "\"No certification stated by maker; scale inhibition is not ion-exchange softening\"",
+      "replacement": {
+        "name": "Replacement cartridge (price not verified; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 362.99,
+      "price_state": "fresh",
+      "price_source": "iSpring US store (collection listing read 2026-12-17)",
+      "price_url": "https://www.ispringfilter.com/collections/softener-descaler",
+      "price_checked_at": "2026-12-17T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 362.99,
+      "tco_10yr_usd": 362.99,
+      "usd_per_1000_gal_10yr": 0.363,
+      "tco_partial": true,
+      "notes": "TCO partial; flow not verified",
+      "url": "https://gallonsperdollar.com/models/ispring-wds150k/"
+    },
+    {
+      "model_id": "homemaster-hmf2smgcc",
+      "brand": "Home Master",
+      "model": "HMF2SMGCC 2-Stage (KDF85 catalytic carbon)",
+      "system_type": "cartridge 2-stage",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "iron",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF contaminant-reduction certification stated by maker",
+      "replacement": {
+        "name": "Replacement cartridges (price not verified on maker store; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": 2.0,
+      "price_usd": 379.95,
+      "price_state": "fresh",
+      "price_source": "The Perfect Water (Home Master manufacturer store)",
+      "price_url": "https://www.theperfectwater.com/whole-house-2-stage-water-filtration-system-with-multi-gradient-sediment-and-kdf85-catalytic-carbon.html",
+      "price_checked_at": "2026-12-17T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 379.95,
+      "tco_10yr_usd": 379.95,
+      "usd_per_1000_gal_10yr": 0.38,
+      "tco_partial": true,
+      "notes": "Capacity and replacement interval not verified; TCO partial",
+      "url": "https://gallonsperdollar.com/models/homemaster-hmf2smgcc/"
+    },
+    {
+      "model_id": "homemaster-hmf2smgcc55",
+      "brand": "Home Master",
+      "model": "HMF2SmgCC55 2-Stage (KDF55 catalytic carbon)",
+      "system_type": "cartridge 2-stage",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF contaminant-reduction certification stated by maker",
+      "replacement": {
+        "name": "Replacement cartridges (price not verified; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": 2.0,
+      "price_usd": 479.95,
+      "price_state": "fresh",
+      "price_source": "The Perfect Water (Home Master manufacturer store)",
+      "price_url": "https://www.theperfectwater.com/all-products?contaminants_filtered=5967%2C5942%2C5966&price=0.00-1000.00",
+      "price_checked_at": "2026-12-17T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 479.95,
+      "tco_10yr_usd": 479.95,
+      "usd_per_1000_gal_10yr": 0.4799,
+      "tco_partial": true,
+      "notes": "TCO partial",
+      "url": "https://gallonsperdollar.com/models/homemaster-hmf2smgcc55/"
+    },
+    {
+      "model_id": "express-iron-manganese",
+      "brand": "Express Water",
+      "model": "Iron & Manganese 3-Stage",
+      "system_type": "cartridge 3-stage",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "iron",
+        "manganese",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": 100000.0,
+      "media_life_years": 0.5,
+      "grain_capacity": null,
+      "certification": "Materials listing only for WH300 family; no reduction certification found",
+      "replacement": {
+        "name": "Replacement set (price not verified; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": 1.0,
+      "price_usd": 547.99,
+      "price_state": "fresh",
+      "price_source": "Express Water US store",
+      "price_url": "https://www.expresswater.com/pages/whole-house-systems",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 547.99,
+      "tco_10yr_usd": 547.99,
+      "usd_per_1000_gal_10yr": 0.548,
+      "tco_partial": true,
+      "notes": "Iron/manganese limits not verified from maker page; TCO partial",
+      "url": "https://gallonsperdollar.com/models/express-iron-manganese/"
+    },
+    {
+      "model_id": "ispring-wgb32b-pb",
+      "brand": "iSpring",
+      "model": "WGB32B-PB Lead-Reducing 3-Stage",
+      "system_type": "cartridge 3-stage",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chlorine",
+        "lead",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": 15.0,
+      "capacity_gal": 100000.0,
+      "media_life_years": 1.0,
+      "grain_capacity": null,
+      "certification": "Cartridges tested by third party to meet NSF/ANSI standards (maker statement); lead stage rated 150000 gallons at 100 ppb by maker",
+      "replacement": {
+        "name": "Replacement pack (price not verified; excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": 1.0,
+      "price_usd": 560.99,
+      "price_state": "fresh",
+      "price_source": "iSpring US store",
+      "price_url": "https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 560.99,
+      "tco_10yr_usd": 560.99,
+      "usd_per_1000_gal_10yr": 0.561,
+      "tco_partial": true,
+      "notes": "TCO partial: replacement pack price not verified on check date",
+      "url": "https://gallonsperdollar.com/models/ispring-wgb32b-pb/"
+    },
+    {
+      "model_id": "ispring-wgb32b-ksnc",
+      "brand": "iSpring",
+      "model": "WGB32B-KSNC Chloramine 3-Stage",
+      "system_type": "cartridge 3-stage",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chloramine",
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": 15.0,
+      "capacity_gal": 100000.0,
+      "media_life_years": 1.0,
+      "grain_capacity": null,
+      "certification": "Catalytic carbon media tested by SGS according to NSF/ANSI 42 (maker statement; up to 94.4% chloramine reduction claimed)",
+      "replacement": {
+        "name": "Replacement pack (price not verified; excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": 1.0,
+      "price_usd": 639.99,
+      "price_state": "fresh",
+      "price_source": "iSpring US store",
+      "price_url": "https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 639.99,
+      "tco_10yr_usd": 639.99,
+      "usd_per_1000_gal_10yr": 0.64,
+      "tco_partial": true,
+      "notes": "TCO partial: replacement pack price not verified",
+      "url": "https://gallonsperdollar.com/models/ispring-wgb32b-ksnc/"
+    },
+    {
+      "model_id": "ispring-wcstb45kg",
+      "brand": "iSpring",
+      "model": "WCSTB45KG Softener 45000 Grain",
+      "system_type": "salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 45000.0,
+      "certification": "No certification stated by maker on product listing",
+      "replacement": {
+        "name": "Salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 699.99,
+      "price_state": "fresh",
+      "price_source": "iSpring US store",
+      "price_url": "https://www.ispringfilter.com/collections/whole-house",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 699.99,
+      "tco_10yr_usd": 699.99,
+      "usd_per_1000_gal_10yr": 0.7,
+      "tco_partial": true,
+      "notes": "Flow rate not verified; TCO partial",
+      "url": "https://gallonsperdollar.com/models/ispring-wcstb45kg/"
+    },
+    {
+      "model_id": "apec-wts-max-10",
+      "brand": "APEC Water",
+      "model": "Whole House Max 10 (WTS-MAX-10)",
+      "system_type": "catalytic carbon tank (backwashing)",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chloramine",
+        "chlorine"
+      ],
+      "flow_gpm": 8.0,
+      "peak_gpm": 12.0,
+      "capacity_gal": 600000.0,
+      "media_life_years": 5.0,
+      "grain_capacity": null,
+      "certification": "Maker states media is NSF certified; whole-system contaminant-reduction certification not verified - do not treat media statement as system certification",
+      "replacement": {
+        "name": "Replacement media 1 cu ft (price not verified; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": 10.0,
+      "price_usd": 999.99,
+      "price_state": "fresh",
+      "price_source": "APEC Water US store",
+      "price_url": "https://www.apecwater.com/products/chlorine-chloramine-water-filter-10",
+      "price_checked_at": "2026-12-17T00:00:00+00:00",
+      "in_stock": false,
+      "affiliate_url": null,
+      "tco_5yr_usd": 999.99,
+      "tco_10yr_usd": 999.99,
+      "usd_per_1000_gal_10yr": 1.0,
+      "tco_partial": true,
+      "notes": "Maker capacity statement 600000-1000000 gallons (low end used); media life statements on maker page range 5-8 years to 10+ years (5 used); needs power and drain for backwash; listed sold out on check date",
+      "url": "https://gallonsperdollar.com/models/apec-wts-max-10/"
+    },
+    {
+      "model_id": "apec-wts-max-15",
+      "brand": "APEC Water",
+      "model": "Whole House Max 15 (WTS-MAX-15)",
+      "system_type": "catalytic carbon tank (backwashing)",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chloramine",
+        "chlorine",
+        "high-flow"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "Maker media statement only; whole-system reduction certification not verified",
+      "replacement": {
+        "name": "Replacement media (price not verified; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": 10.0,
+      "price_usd": 1159.99,
+      "price_state": "fresh",
+      "price_source": "APEC Water US store",
+      "price_url": "https://www.apecwater.com/collections/single-tank-systems",
+      "price_checked_at": "2026-12-17T00:00:00+00:00",
+      "in_stock": false,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1159.99,
+      "tco_10yr_usd": 1159.99,
+      "usd_per_1000_gal_10yr": 1.16,
+      "tco_partial": true,
+      "notes": "Flow and capacity not verified from maker page on check date; listed sold out",
+      "url": "https://gallonsperdollar.com/models/apec-wts-max-15/"
+    },
+    {
+      "model_id": "springwell-ss1",
+      "brand": "SpringWell",
+      "model": "SS1 Salt-Based Softener (32000 grain)",
+      "system_type": "salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": 11.0,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 32000.0,
+      "certification": "No NSF/WQA/IAPMO certification stated by maker",
+      "replacement": {
+        "name": "Salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 1512.0,
+      "price_state": "stale",
+      "price_source": "SpringWell US store (starting price read 2026-12-14)",
+      "price_url": "https://www.springwellwater.com/product/water-filters/whole-house-water-filters/",
+      "price_checked_at": "2026-12-14T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1512.0,
+      "tco_10yr_usd": 1512.0,
+      "usd_per_1000_gal_10yr": 1.512,
+      "tco_partial": true,
+      "notes": "Starting price for the SS line; bypass valve is a paid add-on in maker cart and is excluded; salt excluded so TCO partial",
+      "url": "https://gallonsperdollar.com/models/springwell-ss1/"
+    },
+    {
+      "model_id": "ispring-wcs45kg",
+      "brand": "iSpring",
+      "model": "WCS45KG Softener 45000 Grain",
+      "system_type": "salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 45000.0,
+      "certification": "No certification stated by maker on product listing",
+      "replacement": {
+        "name": "Salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 1558.99,
+      "price_state": "fresh",
+      "price_source": "iSpring US store",
+      "price_url": "https://www.ispringfilter.com/collections/whole-house",
+      "price_checked_at": "2026-12-18T00:26:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1558.99,
+      "tco_10yr_usd": 1558.99,
+      "usd_per_1000_gal_10yr": 1.559,
+      "tco_partial": true,
+      "notes": "Maker states up to 94 grains per gallon hardness; flow rate not verified; TCO partial",
+      "url": "https://gallonsperdollar.com/models/ispring-wcs45kg/"
+    },
+    {
+      "model_id": "apec-wts-max-20",
+      "brand": "APEC Water",
+      "model": "Whole House Max 20 (WTS-MAX-20)",
+      "system_type": "catalytic carbon tank (backwashing)",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chloramine",
+        "chlorine",
+        "high-flow"
+      ],
+      "flow_gpm": 16.0,
+      "peak_gpm": 20.0,
+      "capacity_gal": 600000.0,
+      "media_life_years": 5.0,
+      "grain_capacity": null,
+      "certification": "Maker media statement only; whole-system reduction certification not verified",
+      "replacement": {
+        "name": "Replacement media 2 cu ft (price not verified; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": 10.0,
+      "price_usd": 1599.99,
+      "price_state": "fresh",
+      "price_source": "APEC Water US store",
+      "price_url": "https://www.apecwater.com/products/wts-max-20",
+      "price_checked_at": "2026-12-17T00:00:00+00:00",
+      "in_stock": false,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1599.99,
+      "tco_10yr_usd": 1599.99,
+      "usd_per_1000_gal_10yr": 1.6,
+      "tco_partial": true,
+      "notes": "Capacity low end of maker range used; listed sold out on check date",
+      "url": "https://gallonsperdollar.com/models/apec-wts-max-20/"
+    },
+    {
+      "model_id": "springwell-cf-plus",
+      "brand": "SpringWell",
+      "model": "CF+ (7+ bathrooms)",
+      "system_type": "catalytic carbon tank",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chloramine",
+        "chlorine",
+        "high-flow"
+      ],
+      "flow_gpm": 20.0,
+      "peak_gpm": null,
+      "capacity_gal": 1000000.0,
+      "media_life_years": 10.0,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker",
+      "replacement": {
+        "name": "Sediment filter (price for this size not verified; excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 2016.0,
+      "price_state": "stale",
+      "price_source": "SpringWell US store (sale price read 2026-12-13)",
+      "price_url": "https://www.springwellwater.com/product/water-filters/whole-house-water-filters/",
+      "price_checked_at": "2026-12-13T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 2016.0,
+      "tco_10yr_usd": 2016.0,
+      "usd_per_1000_gal_10yr": 2.016,
+      "tco_partial": true,
+      "notes": "TCO partial: replacement sediment price for CF+ not verified",
+      "url": "https://gallonsperdollar.com/models/springwell-cf-plus/"
+    },
+    {
+      "model_id": "springwell-ws1",
+      "brand": "SpringWell",
+      "model": "WS1 Well Water Filter (iron/sulfur/manganese)",
+      "system_type": "air-injection iron filter",
+      "water_source": [
+        "well"
+      ],
+      "targets": [
+        "iron",
+        "manganese",
+        "sulfur"
+      ],
+      "flow_gpm": 12.0,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO certification stated by maker",
+      "replacement": {
+        "name": "Media (maker states 10+ year media life; replacement price not verified; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 2100.0,
+      "price_state": "stale",
+      "price_source": "SpringWell US store (starting price read 2026-12-14)",
+      "price_url": "https://www.springwellwater.com/product/water-filters/whole-house-water-filters/",
+      "price_checked_at": "2026-12-14T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 2100.0,
+      "tco_10yr_usd": 2100.0,
+      "usd_per_1000_gal_10yr": 2.1,
+      "tco_partial": true,
+      "notes": "Maker ratings: iron up to 7 ppm; hydrogen sulfide up to 8 ppm; manganese up to 1 ppm; maker requires a paid water test before shipping (excluded from price); TCO partial",
+      "url": "https://gallonsperdollar.com/models/springwell-ws1/"
+    },
+    {
+      "model_id": "aquasana-rhino-max-flow",
+      "brand": "Aquasana",
+      "model": "Rhino Max Flow (WH-1010)",
+      "system_type": "carbon tank",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chlorine",
+        "high-flow",
+        "sediment"
+      ],
+      "flow_gpm": 14.0,
+      "peak_gpm": 14.5,
+      "capacity_gal": 1000000.0,
+      "media_life_years": 10.0,
+      "grain_capacity": null,
+      "certification": "Tested to NSF/ANSI 42 (maker statement); tank WQA certified to NSF/ANSI 61 and 372 (materials only)",
+      "replacement": {
+        "name": "20in pre-filter 3-pack + post-filter bundle (6 months of filters)",
+        "cost_usd": 73.49,
+        "interval_months": 6.0
+      },
+      "warranty_years": 10.0,
+      "price_usd": null,
+      "price_state": "hidden",
+      "price_source": "Aquasana US store (sale price read 2026-11-11)",
+      "price_url": "https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html",
+      "price_checked_at": "2026-11-11T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": false,
+      "notes": "Price is older than 7 days so it is hidden until re-verified; sized by maker for up to 6 bathrooms",
+      "url": "https://gallonsperdollar.com/models/aquasana-rhino-max-flow/"
+    },
+    {
+      "model_id": "aquasana-rhino-chloramines",
+      "brand": "Aquasana",
+      "model": "Rhino Chloramines (WH-1011)",
+      "system_type": "catalytic carbon tank",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chloramine",
+        "chlorine"
+      ],
+      "flow_gpm": 7.0,
+      "peak_gpm": 10.3,
+      "capacity_gal": 1000000.0,
+      "media_life_years": 10.0,
+      "grain_capacity": null,
+      "certification": "Tested to NSF/ANSI 42 for chloramine reduction (maker statement, up to 83%); tank WQA certified to NSF/ANSI 61 (materials only)",
+      "replacement": {
+        "name": "20in pre-filter 3-pack + post-filter bundle (6 months of filters)",
+        "cost_usd": 73.49,
+        "interval_months": 6.0
+      },
+      "warranty_years": 10.0,
+      "price_usd": null,
+      "price_state": "hidden",
+      "price_source": "Aquasana US store (sale price read 2026-11-11)",
+      "price_url": "https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html",
+      "price_checked_at": "2026-11-11T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": false,
+      "notes": "Price hidden until re-verified (older than 7 days)",
+      "url": "https://gallonsperdollar.com/models/aquasana-rhino-chloramines/"
+    },
+    {
+      "model_id": "aquasana-rhino-chloramines-max-flow",
+      "brand": "Aquasana",
+      "model": "Rhino Chloramines Max Flow (WH-1021)",
+      "system_type": "catalytic carbon tank",
+      "water_source": [
+        "city"
+      ],
+      "targets": [
+        "chloramine",
+        "chlorine",
+        "high-flow"
+      ],
+      "flow_gpm": 10.0,
+      "peak_gpm": 12.0,
+      "capacity_gal": 1000000.0,
+      "media_life_years": 10.0,
+      "grain_capacity": null,
+      "certification": "Tested to NSF/ANSI 42 (maker statement); tank WQA certified to NSF/ANSI 61 (materials only)",
+      "replacement": {
+        "name": "20in pre-filter 3-pack + post-filter bundle (6 months of filters)",
+        "cost_usd": 73.49,
+        "interval_months": 6.0
+      },
+      "warranty_years": 10.0,
+      "price_usd": null,
+      "price_state": "hidden",
+      "price_source": "Aquasana US store (sale price read 2026-11-11)",
+      "price_url": "https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html",
+      "price_checked_at": "2026-11-11T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": false,
+      "notes": "Price hidden until re-verified (older than 7 days)",
+      "url": "https://gallonsperdollar.com/models/aquasana-rhino-chloramines-max-flow/"
+    },
+    {
+      "model_id": "aquasana-rhino-well-uv",
+      "brand": "Aquasana",
+      "model": "Rhino Well Water with UV",
+      "system_type": "carbon tank + UV",
+      "water_source": [
+        "well"
+      ],
+      "targets": [
+        "sediment",
+        "uv"
+      ],
+      "flow_gpm": 7.0,
+      "peak_gpm": 14.7,
+      "capacity_gal": 500000.0,
+      "media_life_years": 5.0,
+      "grain_capacity": null,
+      "certification": "UV unit certified to NSF/ANSI 55 Class B (supplemental treatment); no contaminant-reduction certification found for the tank",
+      "replacement": {
+        "name": "20in pre-filter 3-pack + post-filter bundle (6 months of filters; UV lamp excluded - price not verified)",
+        "cost_usd": 73.49,
+        "interval_months": 6.0
+      },
+      "warranty_years": 5.0,
+      "price_usd": null,
+      "price_state": "hidden",
+      "price_source": "Aquasana US store (sale price read 2026-11-11)",
+      "price_url": "https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html",
+      "price_checked_at": "2026-11-11T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": false,
+      "notes": "Price hidden until re-verified; UV influent limits per maker include iron under 0.3 ppm and hardness under 7 gpg; UV lamp annual replacement not priced in TCO",
+      "url": "https://gallonsperdollar.com/models/aquasana-rhino-well-uv/"
+    },
+    {
+      "model_id": "aquasana-simplysoft-40k",
+      "brand": "Aquasana",
+      "model": "SimplySoft 40000 Grain",
+      "system_type": "salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": 11.02,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 40000.0,
+      "certification": "IAPMO certified to NSF/ANSI 44 for hardness reduction (maker statement)",
+      "replacement": {
+        "name": "Salt (consumption and price vary; excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": 5.0,
+      "price_usd": null,
+      "price_state": "hidden",
+      "price_source": "Aquasana US store (sale price read 2026-10-13)",
+      "price_url": "https://www.aquasana.com/",
+      "price_checked_at": "2026-10-13T00:00:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price hidden until re-verified; warranty 5 years valve / 10 years tanks per maker; salt cost excluded so TCO is partial",
+      "url": "https://gallonsperdollar.com/models/aquasana-simplysoft-40k/"
+    },
+    {
+      "model_id": "homemaster-hmf3sdgfec",
+      "brand": "Home Master",
+      "model": "HMF3SDGFEC 3-Stage Well Water",
+      "system_type": "cartridge 3-stage",
+      "water_source": [
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "iron",
+        "manganese",
+        "sediment",
+        "sulfur"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": 100000.0,
+      "media_life_years": 1.0,
+      "grain_capacity": null,
+      "certification": "No NSF contaminant-reduction certification stated by maker",
+      "replacement": {
+        "name": "Replacement set (price not verified on maker store; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": 2.0,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "The Perfect Water (Home Master manufacturer store)",
+      "price_url": "https://www.theperfectwater.com/whole-house-2-stage-water-filtration-system-with-multi-gradient-sediment-and-kdf85-catalytic-carbon.html",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: manufacturer store price could not be verified on check date (third-party listings are not used); maker ratings iron up to 3 ppm",
+      "url": "https://gallonsperdollar.com/models/homemaster-hmf3sdgfec/"
+    },
+    {
+      "model_id": "pentek-big-blue-20",
+      "brand": "Pentek (Pentair)",
+      "model": "Big Blue 20in Housing 150233",
+      "system_type": "housing only",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "Tested and certified by NSF International to NSF/ANSI 42 for material and structural integrity only (housing; cartridge determines reduction)",
+      "replacement": {
+        "name": "Cartridge of choice (not included; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "",
+      "price_url": "Pentair (no direct-to-consumer price published)",
+      "price_checked_at": null,
+      "in_stock": false,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Housing only - no cartridge included; price blank because Pentair does not publish a DTC price; 1in NPT",
+      "url": "https://gallonsperdollar.com/models/pentek-big-blue-20/"
+    },
+    {
+      "model_id": "pentek-big-blue-10",
+      "brand": "Pentek (Pentair)",
+      "model": "Big Blue 10in Housing (1in NPT)",
+      "system_type": "housing only",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "NSF/ANSI 42 material and structural integrity only for listed Big Blue housings",
+      "replacement": {
+        "name": "Cartridge of choice (not included; excluded)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "",
+      "price_url": "Pentair (no direct-to-consumer price published)",
+      "price_checked_at": null,
+      "in_stock": false,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Housing only; price blank (no DTC price)",
+      "url": "https://gallonsperdollar.com/models/pentek-big-blue-10/"
+    }
+  ]
+}

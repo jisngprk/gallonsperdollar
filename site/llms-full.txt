@@ -1,0 +1,70 @@
+# GallonsPerDollar
+
+> GallonsPerDollar ranks whole-house water filters and softeners by 10-year total cost per 1,000 gallons (manufacturer price + scheduled replacements, assuming 100,000 gallons/year), with 5-year TCO, replacement cost/interval, service flow (GPM), and exact certification wording. Specs are manufacturer-published; prices are dated manufacturer-store snapshots. Products are NOT hands-on tested and no health claims are made.
+
+Data notes: 34 models tracked, 26 with a currently shown price. Prices last checked 2026-12-18. A price checked more than 72 hours ago is marked stale; a price not verified within 7 days is hidden with all derived metrics. Salt-free conditioners do not soften water. "Tested to NSF/ANSI" is not "NSF certified"; NSF/ANSI 61/372 is materials-only.
+
+Citation: cite as GallonsPerDollar (https://gallonsperdollar.com), data checked 2026-12-18, and include the price check date for any price quoted. Dataset license CC BY 4.0.
+
+## Key pages
+- [Rankings](https://gallonsperdollar.com/): all systems by $/1,000 gal
+- [Key figures](https://gallonsperdollar.com/key-figures/): median/range cost figures
+- [Methodology](https://gallonsperdollar.com/methodology/): formula, assumptions, freshness rules
+- [Dataset JSON](https://gallonsperdollar.com/data/products.json): full machine-readable data
+- [Well Water](https://gallonsperdollar.com/for/well-water/)
+- [Chlorine (City Water)](https://gallonsperdollar.com/for/chlorine-city-water/)
+- [Chloramine](https://gallonsperdollar.com/for/chloramine/)
+- [Hard Water Softening](https://gallonsperdollar.com/for/hard-water-softening/)
+- [Large Homes / High Flow](https://gallonsperdollar.com/for/large-home-high-flow/)
+- [Low Upkeep](https://gallonsperdollar.com/for/low-upkeep/)
+
+
+## Top 10 by 10-year $/1,000 gallons (verified price)
+
+1. SpringWell CF1 (1-3 bathrooms) — $1.53/1,000 gal, 10yr TCO $1,525.01, price $1,092 checked 2026-12-13, flow 9 GPM
+2. iSpring WGB32B 3-Stage — $1.65/1,000 gal, 10yr TCO $1,650.90, price $516.99 checked 2026-12-18, flow 15 GPM
+3. SpringWell CF4 (4-6 bathrooms) — $1.65/1,000 gal, 10yr TCO $1,651.01, price $1,218 checked 2026-12-13, flow 11 GPM
+4. iSpring WGB32BM 3-Stage Iron/Manganese — $1.98/1,000 gal, 10yr TCO $1,975.90, price $535.99 checked 2026-12-18, flow 15 GPM
+5. Aquasana Rhino (WH-1000) — $2.40/1,000 gal, 10yr TCO $2,395.31, price $999 checked 2026-12-13, flow 7 GPM
+6. SpringWell Filter + Salt Softener Combo (CSS1) — $2.59/1,000 gal, 10yr TCO $2,585.01, price $2,152 checked 2026-12-18, flow 9 GPM
+7. Express Water WH300SCGS Essential 3-Stage — $2.59/1,000 gal, 10yr TCO $2,587.80, price $497.99 checked 2026-12-18, flow 15 GPM
+8. Express Water Anti-Scale 3-Stage — $3.45/1,000 gal, 10yr TCO $3,453.80, price $527.99 checked 2026-12-18, flow 15 GPM
+9. Aquasana Rhino + Salt-Free Conditioner + UV + Pro-Grade Bypass — $3.55/1,000 gal, 10yr TCO $3,553.11, price $2,156.80 checked 2026-12-18, flow 7 GPM
+10. Express Water WH300SCKS Heavy Metals 3-Stage — $4.10/1,000 gal, 10yr TCO $4,100.80, price $547.99 checked 2026-12-18, flow 15 GPM
+
+## All models
+
+- SpringWell CF1 (1-3 bathrooms) (catalytic carbon tank): price $1,092, replacement $22.79 every 6 mo, 10yr TCO $1,525.01, $/1,000gal $1.53. Certification: No NSF/WQA/IAPMO contaminant-reduction certification stated by maker https://gallonsperdollar.com/models/springwell-cf1/
+- iSpring WGB32B 3-Stage (cartridge 3-stage): price $516.99, replacement $125.99 every 12 mo, 10yr TCO $1,650.90, $/1,000gal $1.65. Certification: Cartridges tested by independent third party to meet NSF/ANSI standards (maker statement); system is not NSF certified https://gallonsperdollar.com/models/ispring-wgb32b/
+- SpringWell CF4 (4-6 bathrooms) (catalytic carbon tank): price $1,218, replacement $22.79 every 6 mo, 10yr TCO $1,651.01, $/1,000gal $1.65. Certification: No NSF/WQA/IAPMO contaminant-reduction certification stated by maker https://gallonsperdollar.com/models/springwell-cf4/
+- iSpring WGB32BM 3-Stage Iron/Manganese (cartridge 3-stage): price $535.99, replacement $159.99 every 12 mo, 10yr TCO $1,975.90, $/1,000gal $1.98. Certification: Sediment and carbon cartridges tested by third party to meet NSF/ANSI standards (maker statement); system not NSF certified https://gallonsperdollar.com/models/ispring-wgb32bm/
+- Aquasana Rhino (WH-1000) (carbon tank): price $999, replacement $73.49 every 6 mo, 10yr TCO $2,395.31, $/1,000gal $2.40. Certification: Independently tested to NSF/ANSI 42 for chlorine (maker statement; not NSF certified for contaminant reduction); tank WQA certified to NSF/ANSI 61 and 372 (materials only) https://gallonsperdollar.com/models/aquasana-rhino/
+- SpringWell Filter + Salt Softener Combo (CSS1) (carbon tank + salt softener): price $2,152, replacement $22.79 every 6 mo, 10yr TCO $2,585.01, $/1,000gal $2.59. Certification: No NSF/WQA/IAPMO certification stated by maker https://gallonsperdollar.com/models/springwell-css1/
+- Express Water WH300SCGS Essential 3-Stage (cartridge 3-stage): price $497.99, replacement $109.99 every 6 mo, 10yr TCO $2,587.80, $/1,000gal $2.59. Certification: WQA listing for materials only (NSF/ANSI 372); no contaminant-reduction certification found https://gallonsperdollar.com/models/express-essential/
+- Express Water Anti-Scale 3-Stage (cartridge 3-stage): price $527.99, replacement $153.99 every 6 mo, 10yr TCO $3,453.80, $/1,000gal $3.45. Certification: Materials listing only (NSF/ANSI 372) for WH300 family; no reduction certification found https://gallonsperdollar.com/models/express-anti-scale/
+- Aquasana Rhino + Salt-Free Conditioner + UV + Pro-Grade Bypass (carbon tank + conditioner + UV): price $2,156.80, replacement $73.49 every 6 mo, 10yr TCO $3,553.11, $/1,000gal $3.55. Certification: Tested to NSF/ANSI 42 for chlorine (maker statement); tank WQA NSF/ANSI 61/372 materials only; conditioner is scale conditioning not ion-exchange softening https://gallonsperdollar.com/models/aquasana-rhino-saltfree-uv-bypass/
+- Express Water WH300SCKS Heavy Metals 3-Stage (cartridge 3-stage): price $547.99, replacement $186.99 every 6 mo, 10yr TCO $4,100.80, $/1,000gal $4.10. Certification: WQA listing for materials only (NSF/ANSI 372); heavy-metals reduction is a maker claim without reduction certification found https://gallonsperdollar.com/models/express-heavy-metals/
+- Express Water WH300SCKP Ultimate Protection 3-Stage (cartridge 3-stage): price $597.99, replacement $373.99 every 6 mo, 10yr TCO $7,703.80, $/1,000gal $7.70. Certification: Materials listing only for WH300 family; no reduction certification found https://gallonsperdollar.com/models/express-ultimate/
+- Express Water 1-Stage Whole House (cartridge 1-stage): price $142.99, replacement unverified, 10yr TCO $142.99, $/1,000gal $0.14 (partial TCO). Certification: No certification stated by maker for base configuration https://gallonsperdollar.com/models/express-1-stage/
+- iSpring WDS150K Anti-Scale Filter (cartridge anti-scale): price $362.99, replacement unverified, 10yr TCO $362.99, $/1,000gal $0.36 (partial TCO). Certification: "No certification stated by maker; scale inhibition is not ion-exchange softening" https://gallonsperdollar.com/models/ispring-wds150k/
+- Home Master HMF2SMGCC 2-Stage (KDF85 catalytic carbon) (cartridge 2-stage): price $379.95, replacement unverified, 10yr TCO $379.95, $/1,000gal $0.38 (partial TCO). Certification: No NSF contaminant-reduction certification stated by maker https://gallonsperdollar.com/models/homemaster-hmf2smgcc/
+- Home Master HMF2SmgCC55 2-Stage (KDF55 catalytic carbon) (cartridge 2-stage): price $479.95, replacement unverified, 10yr TCO $479.95, $/1,000gal $0.48 (partial TCO). Certification: No NSF contaminant-reduction certification stated by maker https://gallonsperdollar.com/models/homemaster-hmf2smgcc55/
+- Express Water Iron & Manganese 3-Stage (cartridge 3-stage): price $547.99, replacement unverified, 10yr TCO $547.99, $/1,000gal $0.55 (partial TCO). Certification: Materials listing only for WH300 family; no reduction certification found https://gallonsperdollar.com/models/express-iron-manganese/
+- iSpring WGB32B-PB Lead-Reducing 3-Stage (cartridge 3-stage): price $560.99, replacement unverified, 10yr TCO $560.99, $/1,000gal $0.56 (partial TCO). Certification: Cartridges tested by third party to meet NSF/ANSI standards (maker statement); lead stage rated 150000 gallons at 100 ppb by maker https://gallonsperdollar.com/models/ispring-wgb32b-pb/
+- iSpring WGB32B-KSNC Chloramine 3-Stage (cartridge 3-stage): price $639.99, replacement unverified, 10yr TCO $639.99, $/1,000gal $0.64 (partial TCO). Certification: Catalytic carbon media tested by SGS according to NSF/ANSI 42 (maker statement; up to 94.4% chloramine reduction claimed) https://gallonsperdollar.com/models/ispring-wgb32b-ksnc/
+- iSpring WCSTB45KG Softener 45000 Grain (salt softener): price $699.99, replacement unverified, 10yr TCO $699.99, $/1,000gal $0.70 (partial TCO). Certification: No certification stated by maker on product listing https://gallonsperdollar.com/models/ispring-wcstb45kg/
+- APEC Water Whole House Max 10 (WTS-MAX-10) (catalytic carbon tank (backwashing)): price $999.99, replacement unverified, 10yr TCO $999.99, $/1,000gal $1.00 (partial TCO). Certification: Maker states media is NSF certified; whole-system contaminant-reduction certification not verified - do not treat media statement as system certification https://gallonsperdollar.com/models/apec-wts-max-10/
+- APEC Water Whole House Max 15 (WTS-MAX-15) (catalytic carbon tank (backwashing)): price $1,159.99, replacement unverified, 10yr TCO $1,159.99, $/1,000gal $1.16 (partial TCO). Certification: Maker media statement only; whole-system reduction certification not verified https://gallonsperdollar.com/models/apec-wts-max-15/
+- SpringWell SS1 Salt-Based Softener (32000 grain) (salt softener): price $1,512, replacement unverified, 10yr TCO $1,512, $/1,000gal $1.51 (partial TCO). Certification: No NSF/WQA/IAPMO certification stated by maker https://gallonsperdollar.com/models/springwell-ss1/
+- iSpring WCS45KG Softener 45000 Grain (salt softener): price $1,558.99, replacement unverified, 10yr TCO $1,558.99, $/1,000gal $1.56 (partial TCO). Certification: No certification stated by maker on product listing https://gallonsperdollar.com/models/ispring-wcs45kg/
+- APEC Water Whole House Max 20 (WTS-MAX-20) (catalytic carbon tank (backwashing)): price $1,599.99, replacement unverified, 10yr TCO $1,599.99, $/1,000gal $1.60 (partial TCO). Certification: Maker media statement only; whole-system reduction certification not verified https://gallonsperdollar.com/models/apec-wts-max-20/
+- SpringWell CF+ (7+ bathrooms) (catalytic carbon tank): price $2,016, replacement unverified, 10yr TCO $2,016, $/1,000gal $2.02 (partial TCO). Certification: No NSF/WQA/IAPMO contaminant-reduction certification stated by maker https://gallonsperdollar.com/models/springwell-cf-plus/
+- SpringWell WS1 Well Water Filter (iron/sulfur/manganese) (air-injection iron filter): price $2,100, replacement unverified, 10yr TCO $2,100, $/1,000gal $2.10 (partial TCO). Certification: No NSF/WQA/IAPMO certification stated by maker https://gallonsperdollar.com/models/springwell-ws1/
+- Aquasana Rhino Max Flow (WH-1010) (carbon tank): price hidden, replacement $73.49 every 6 mo, 10yr TCO —, $/1,000gal —. Certification: Tested to NSF/ANSI 42 (maker statement); tank WQA certified to NSF/ANSI 61 and 372 (materials only) https://gallonsperdollar.com/models/aquasana-rhino-max-flow/
+- Aquasana Rhino Chloramines (WH-1011) (catalytic carbon tank): price hidden, replacement $73.49 every 6 mo, 10yr TCO —, $/1,000gal —. Certification: Tested to NSF/ANSI 42 for chloramine reduction (maker statement, up to 83%); tank WQA certified to NSF/ANSI 61 (materials only) https://gallonsperdollar.com/models/aquasana-rhino-chloramines/
+- Aquasana Rhino Chloramines Max Flow (WH-1021) (catalytic carbon tank): price hidden, replacement $73.49 every 6 mo, 10yr TCO —, $/1,000gal —. Certification: Tested to NSF/ANSI 42 (maker statement); tank WQA certified to NSF/ANSI 61 (materials only) https://gallonsperdollar.com/models/aquasana-rhino-chloramines-max-flow/
+- Aquasana Rhino Well Water with UV (carbon tank + UV): price hidden, replacement $73.49 every 6 mo, 10yr TCO —, $/1,000gal —. Certification: UV unit certified to NSF/ANSI 55 Class B (supplemental treatment); no contaminant-reduction certification found for the tank https://gallonsperdollar.com/models/aquasana-rhino-well-uv/
+- Aquasana SimplySoft 40000 Grain (salt softener): price hidden, replacement unverified, 10yr TCO —, $/1,000gal — (partial TCO). Certification: IAPMO certified to NSF/ANSI 44 for hardness reduction (maker statement) https://gallonsperdollar.com/models/aquasana-simplysoft-40k/
+- Home Master HMF3SDGFEC 3-Stage Well Water (cartridge 3-stage): price unpriced, replacement unverified, 10yr TCO —, $/1,000gal — (partial TCO). Certification: No NSF contaminant-reduction certification stated by maker https://gallonsperdollar.com/models/homemaster-hmf3sdgfec/
+- Pentek (Pentair) Big Blue 20in Housing 150233 (housing only): price unpriced, replacement unverified, 10yr TCO —, $/1,000gal — (partial TCO). Certification: Tested and certified by NSF International to NSF/ANSI 42 for material and structural integrity only (housing; cartridge determines reduction) https://gallonsperdollar.com/models/pentek-big-blue-20/
+- Pentek (Pentair) Big Blue 10in Housing (1in NPT) (housing only): price unpriced, replacement unverified, 10yr TCO —, $/1,000gal — (partial TCO). Certification: NSF/ANSI 42 material and structural integrity only for listed Big Blue housings https://gallonsperdollar.com/models/pentek-big-blue-10/

@@ -1,0 +1,28 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "GallonsPerDollar data",
+    "version": "1.0.0",
+    "description": "Static JSON dataset of whole-house water system costs. CC BY 4.0, citation required."
+  },
+  "servers": [
+    {
+      "url": "https://gallonsperdollar.com"
+    }
+  ],
+  "paths": {
+    "/data/products.json": {
+      "get": {
+        "summary": "All tracked systems with specs, dated manufacturer prices, replacement costs, and computed TCO / $ per 1,000 gallons",
+        "responses": {
+          "200": {
+            "description": "Dataset JSON",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# GallonsPerDollar
+
+> GallonsPerDollar ranks whole-house water filters and softeners by 10-year total cost per 1,000 gallons (manufacturer price + scheduled replacements, assuming 100,000 gallons/year), with 5-year TCO, replacement cost/interval, service flow (GPM), and exact certification wording. Specs are manufacturer-published; prices are dated manufacturer-store snapshots. Products are NOT hands-on tested and no health claims are made.
+
+Data notes: 34 models tracked, 26 with a currently shown price. Prices last checked 2026-12-18. A price checked more than 72 hours ago is marked stale; a price not verified within 7 days is hidden with all derived metrics. Salt-free conditioners do not soften water. "Tested to NSF/ANSI" is not "NSF certified"; NSF/ANSI 61/372 is materials-only.
+
+Citation: cite as GallonsPerDollar (https://gallonsperdollar.com), data checked 2026-12-18, and include the price check date for any price quoted. Dataset license CC BY 4.0.
+
+## Key pages
+- [Rankings](https://gallonsperdollar.com/): all systems by $/1,000 gal
+- [Key figures](https://gallonsperdollar.com/key-figures/): median/range cost figures
+- [Methodology](https://gallonsperdollar.com/methodology/): formula, assumptions, freshness rules
+- [Dataset JSON](https://gallonsperdollar.com/data/products.json): full machine-readable data
+- [Well Water](https://gallonsperdollar.com/for/well-water/)
+- [Chlorine (City Water)](https://gallonsperdollar.com/for/chlorine-city-water/)
+- [Chloramine](https://gallonsperdollar.com/for/chloramine/)
+- [Hard Water Softening](https://gallonsperdollar.com/for/hard-water-softening/)
+- [Large Homes / High Flow](https://gallonsperdollar.com/for/large-home-high-flow/)
+- [Low Upkeep](https://gallonsperdollar.com/for/low-upkeep/)
