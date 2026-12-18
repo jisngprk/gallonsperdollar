@@ -42,7 +42,10 @@ COMPARISONS = [
     ("springwell-cf1","ispring-wgb32b"),("aquasana-rhino","ispring-wgb32b"),
     ("springwell-cf4","aquasana-rhino-chloramines-max-flow"),
     ("ispring-wgb32bm","springwell-ws1"),("ispring-wcs45kg","springwell-ss1"),
-    ("apec-wts-max-10","springwell-cf1"),
+    ("apec-wts-max-10","springwell-cf1"),("aquasure-fortitude-pro-1000","springwell-cf1"),
+    ("aquasure-harmony-48k","ispring-wcstb45kg"),("softpro-eco-city-48k","aquasure-harmony-48k"),
+    ("genesis-optima","aquasure-fortitude-pro-600"),("tier1-32k-chloramine-bundle","aquasure-harmony-32k"),
+    ("afw-city-pro-48k","genesis-duo-platinum"),("crystal-quest-softener-filter","softpro-eco-city-48k"),
 ]
 
 def esc(v): return html.escape("" if v is None else str(v), quote=True)
