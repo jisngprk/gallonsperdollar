@@ -2,7 +2,7 @@
   "name": "GallonsPerDollar whole-house water system cost dataset",
   "license": "CC BY 4.0",
   "citation_required": "Cite as: GallonsPerDollar (https://gallonsperdollar.com), data checked 2026-12-18. When citing a price or ranking, include the price check date and note that manufacturer prices change often.",
-  "generated_at": "2026-12-18T03:15:28.000703+00:00",
+  "generated_at": "2026-12-18T03:20:12.446354+00:00",
   "assumptions": {
     "gallons_per_year": 100000,
     "tco": "manufacturer price + scheduled replacements (shortest maker interval; end-of-period replacement excluded)",
@@ -436,6 +436,45 @@
       "url": "https://gallonsperdollar.com/models/express-ultimate/"
     },
     {
+      "model_id": "waterdrop-whf21-pg",
+      "brand": "Waterdrop",
+      "model": "WD-WHF21-PG 2-Stage",
+      "system_type": "cartridge system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "NSF/ANSI 372 lead-free materials only (maker listing); no contaminant-reduction certification",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 119.99,
+      "price_state": "fresh",
+      "price_source": "Waterdrop US store (sale price)",
+      "price_url": "https://www.waterdropfilter.com/collections/whole-house-water-filters/products/waterdrop-whf21-pg-5-micron-2-stage-wholehouse-water-filtration-system/",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 119.99,
+      "tco_10yr_usd": 119.99,
+      "usd_per_1000_gal_10yr": 0.12,
+      "tco_partial": true,
+      "notes": "Maker rated 15 GPM; replacement cartridges excluded; TCO partial",
+      "url": "https://gallonsperdollar.com/models/waterdrop-whf21-pg/"
+    },
+    {
       "model_id": "express-1-stage",
       "brand": "Express Water",
       "model": "1-Stage Whole House",
@@ -472,6 +511,125 @@
       "tco_partial": true,
       "notes": "From price for smallest configuration; flow depends on cartridge chosen; TCO partial",
       "url": "https://gallonsperdollar.com/models/express-1-stage/"
+    },
+    {
+      "model_id": "waterdrop-whf21-fg",
+      "brand": "Waterdrop",
+      "model": "WD-WHF21-FG 2-Stage Iron/Manganese",
+      "system_type": "cartridge system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "iron",
+        "manganese",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "NSF/ANSI 372 lead-free materials only (maker listing); no contaminant-reduction certification",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 154.99,
+      "price_state": "fresh",
+      "price_source": "Waterdrop US store (sale price)",
+      "price_url": "https://www.waterdropfilter.com/collections/whole-house-water-filters/products/whole-house-water-filter-wd-whf21-fg",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 154.99,
+      "tco_10yr_usd": 154.99,
+      "usd_per_1000_gal_10yr": 0.155,
+      "tco_partial": true,
+      "notes": "Maker rated 15 GPM; replacement cartridges excluded; TCO partial",
+      "url": "https://gallonsperdollar.com/models/waterdrop-whf21-fg/"
+    },
+    {
+      "model_id": "waterdrop-whf3t-pg",
+      "brand": "Waterdrop",
+      "model": "WD-WHF3T-PG 3-Stage",
+      "system_type": "cartridge system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "NSF/ANSI 372 lead-free materials only (maker listing); no contaminant-reduction certification",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 269.99,
+      "price_state": "fresh",
+      "price_source": "Waterdrop US store (sale price)",
+      "price_url": "https://www.waterdropfilter.com/products/whole-house-water-filter-for-tap-water-wd-whf3t-pg",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 269.99,
+      "tco_10yr_usd": 269.99,
+      "usd_per_1000_gal_10yr": 0.27,
+      "tco_partial": true,
+      "notes": "Maker rated 15 GPM; replacement cartridges excluded; TCO partial",
+      "url": "https://gallonsperdollar.com/models/waterdrop-whf3t-pg/"
+    },
+    {
+      "model_id": "waterdrop-whf3t-fg",
+      "brand": "Waterdrop",
+      "model": "WD-WHF3T-FG 3-Stage Iron/Manganese",
+      "system_type": "cartridge system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "iron",
+        "manganese",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "NSF/ANSI 372 lead-free materials only (maker listing); no contaminant-reduction certification",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 329.99,
+      "price_state": "fresh",
+      "price_source": "Waterdrop US store (sale price)",
+      "price_url": "https://www.waterdropfilter.com/products/whole-house-water-filter-for-tap-water-wd-whf3t-pg",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 329.99,
+      "tco_10yr_usd": 329.99,
+      "usd_per_1000_gal_10yr": 0.33,
+      "tco_partial": true,
+      "notes": "Maker rated 15 GPM; replacement cartridges excluded; TCO partial",
+      "url": "https://gallonsperdollar.com/models/waterdrop-whf3t-fg/"
     },
     {
       "model_id": "ispring-wds150k",
@@ -626,6 +784,86 @@
       "tco_partial": true,
       "notes": "TCO partial",
       "url": "https://gallonsperdollar.com/models/homemaster-hmf2smgcc55/"
+    },
+    {
+      "model_id": "uswater-magna-2000",
+      "brand": "US Water Systems",
+      "model": "Magna 2000 Dual High Flow Filter",
+      "system_type": "cartridge 2-stage",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "high-flow",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 499.0,
+      "price_state": "fresh",
+      "price_source": "US Water Systems store (from/sale price)",
+      "price_url": "https://uswatersystems.com/collections/water-problems",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 499.0,
+      "tco_10yr_usd": 499.0,
+      "usd_per_1000_gal_10yr": 0.499,
+      "tco_partial": true,
+      "notes": "From/sale price for smallest configuration; TCO partial",
+      "url": "https://gallonsperdollar.com/models/uswater-magna-2000/"
+    },
+    {
+      "model_id": "waterdrop-whf3e-skh",
+      "brand": "Waterdrop",
+      "model": "WD-WHF3E-SKH 3-Stage 9-Stage Filtration",
+      "system_type": "cartridge system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "scale-conditioning",
+        "sediment"
+      ],
+      "flow_gpm": 15.0,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "NSF/ANSI 372 lead-free materials only (maker listing); no contaminant-reduction certification",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 529.99,
+      "price_state": "fresh",
+      "price_source": "Waterdrop US store (sale price)",
+      "price_url": "https://www.waterdropfilter.com/products/whole-house-water-filter-whf3e-skh",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 529.99,
+      "tco_10yr_usd": 529.99,
+      "usd_per_1000_gal_10yr": 0.53,
+      "tco_partial": true,
+      "notes": "Maker rated 15 GPM; replacement cartridges excluded; TCO partial",
+      "url": "https://gallonsperdollar.com/models/waterdrop-whf3e-skh/"
     },
     {
       "model_id": "aquasure-harmony-32k",
@@ -1410,6 +1648,45 @@
       "url": "https://gallonsperdollar.com/models/softpro-eco-city-32k/"
     },
     {
+      "model_id": "kind-e1000",
+      "brand": "Kind Water Systems",
+      "model": "E-1000 Whole House Water Filter",
+      "system_type": "cartridge/carbon system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 999.98,
+      "price_state": "fresh",
+      "price_source": "Kind Water Systems US store",
+      "price_url": "https://kindwater.com/collections/water-filter-systems-for-whole-house",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 999.98,
+      "tco_10yr_usd": 999.98,
+      "usd_per_1000_gal_10yr": 1.0,
+      "tco_partial": true,
+      "notes": "Maker store price as listed (sale pricing varies); conditioner models do not remove hardness; TCO partial",
+      "url": "https://gallonsperdollar.com/models/kind-e1000/"
+    },
+    {
       "model_id": "apec-wts-max-10",
       "brand": "APEC Water",
       "model": "Whole House Max 10 (WTS-MAX-10)",
@@ -1561,6 +1838,84 @@
       "tco_partial": true,
       "notes": "Sale price on maker store listing; salt/media excluded so TCO partial",
       "url": "https://gallonsperdollar.com/models/afw-64k-10/"
+    },
+    {
+      "model_id": "uswater-magna-compact",
+      "brand": "US Water Systems",
+      "model": "Magna Compact Whole House Filter",
+      "system_type": "cartridge system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 1062.95,
+      "price_state": "fresh",
+      "price_source": "US Water Systems store (from/sale price)",
+      "price_url": "https://uswatersystems.com/collections/water-problems",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1062.95,
+      "tco_10yr_usd": 1062.95,
+      "usd_per_1000_gal_10yr": 1.063,
+      "tco_partial": true,
+      "notes": "From/sale price for smallest configuration; TCO partial",
+      "url": "https://gallonsperdollar.com/models/uswater-magna-compact/"
+    },
+    {
+      "model_id": "uswater-bodyguard",
+      "brand": "US Water Systems",
+      "model": "Bodyguard Whole House Filter",
+      "system_type": "carbon system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 1095.0,
+      "price_state": "fresh",
+      "price_source": "US Water Systems store (from/sale price)",
+      "price_url": "https://uswatersystems.com/collections/water-problems",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1095.0,
+      "tco_10yr_usd": 1095.0,
+      "usd_per_1000_gal_10yr": 1.095,
+      "tco_partial": true,
+      "notes": "From/sale price for smallest configuration; TCO partial",
+      "url": "https://gallonsperdollar.com/models/uswater-bodyguard/"
     },
     {
       "model_id": "softpro-chlorine-plus",
@@ -1755,6 +2110,44 @@
       "url": "https://gallonsperdollar.com/models/apec-wts-max-15/"
     },
     {
+      "model_id": "uswater-flexx-hd",
+      "brand": "US Water Systems",
+      "model": "Flexx-HD Economy Metered Softener",
+      "system_type": "salt softener (upflow)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 1179.95,
+      "price_state": "fresh",
+      "price_source": "US Water Systems store (from/sale price)",
+      "price_url": "https://uswatersystems.com/collections/water-problems",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1179.95,
+      "tco_10yr_usd": 1179.95,
+      "usd_per_1000_gal_10yr": 1.18,
+      "tco_partial": true,
+      "notes": "From/sale price for smallest configuration; TCO partial",
+      "url": "https://gallonsperdollar.com/models/uswater-flexx-hd/"
+    },
+    {
       "model_id": "afw-80k-10",
       "brand": "AFWFilters",
       "model": "AFW Series 80k 10% Resin Softener",
@@ -1947,6 +2340,45 @@
       "url": "https://gallonsperdollar.com/models/softpro-well-carbon/"
     },
     {
+      "model_id": "uswater-bodyguard-plus",
+      "brand": "US Water Systems",
+      "model": "Bodyguard Plus Backwashing Filter",
+      "system_type": "carbon tank (backwashing)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 1330.95,
+      "price_state": "fresh",
+      "price_source": "US Water Systems store (from/sale price)",
+      "price_url": "https://uswatersystems.com/collections/water-problems",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1330.95,
+      "tco_10yr_usd": 1330.95,
+      "usd_per_1000_gal_10yr": 1.331,
+      "tco_partial": true,
+      "notes": "From/sale price for smallest configuration; TCO partial",
+      "url": "https://gallonsperdollar.com/models/uswater-bodyguard-plus/"
+    },
+    {
       "model_id": "softpro-elite-city-32k",
       "brand": "SoftPro",
       "model": "Elite Smart HE City 32000 Grain",
@@ -2095,6 +2527,44 @@
       "tco_partial": true,
       "notes": "1-inch upflow valve per maker; salt excluded so TCO partial",
       "url": "https://gallonsperdollar.com/models/softpro-elite-city-48k/"
+    },
+    {
+      "model_id": "uswater-matrixx",
+      "brand": "US Water Systems",
+      "model": "Matrixx Smart Metered Softener",
+      "system_type": "salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 1466.95,
+      "price_state": "fresh",
+      "price_source": "US Water Systems store (from/sale price)",
+      "price_url": "https://uswatersystems.com/collections/water-problems",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1466.95,
+      "tco_10yr_usd": 1466.95,
+      "usd_per_1000_gal_10yr": 1.4669,
+      "tco_partial": true,
+      "notes": "From/sale price for smallest configuration; TCO partial",
+      "url": "https://gallonsperdollar.com/models/uswater-matrixx/"
     },
     {
       "model_id": "genesis-premier-upflow",
@@ -2328,6 +2798,45 @@
       "url": "https://gallonsperdollar.com/models/softpro-elite-city-64k/"
     },
     {
+      "model_id": "kind-backwashing-carbon",
+      "brand": "Kind Water Systems",
+      "model": "Backwashing Carbon Filter",
+      "system_type": "carbon tank (backwashing)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 1590.89,
+      "price_state": "fresh",
+      "price_source": "Kind Water Systems US store",
+      "price_url": "https://kindwater.com/collections/water-filter-systems-for-whole-house",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1590.89,
+      "tco_10yr_usd": 1590.89,
+      "usd_per_1000_gal_10yr": 1.5909,
+      "tco_partial": true,
+      "notes": "Maker store price as listed (sale pricing varies); conditioner models do not remove hardness; TCO partial",
+      "url": "https://gallonsperdollar.com/models/kind-backwashing-carbon/"
+    },
+    {
       "model_id": "apec-wts-max-20",
       "brand": "APEC Water",
       "model": "Whole House Max 20 (WTS-MAX-20)",
@@ -2365,6 +2874,46 @@
       "tco_partial": true,
       "notes": "Capacity low end of maker range used; listed sold out on check date",
       "url": "https://gallonsperdollar.com/models/apec-wts-max-20/"
+    },
+    {
+      "model_id": "kind-e3000",
+      "brand": "Kind Water Systems",
+      "model": "E-3000 Salt-Free Softener + Filter Combo",
+      "system_type": "filter + salt-free conditioner",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "scale-conditioning",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 1727.26,
+      "price_state": "fresh",
+      "price_source": "Kind Water Systems US store",
+      "price_url": "https://kindwater.com/collections/water-filter-systems-for-whole-house",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 1727.26,
+      "tco_10yr_usd": 1727.26,
+      "usd_per_1000_gal_10yr": 1.7273,
+      "tco_partial": true,
+      "notes": "Maker store price as listed (sale pricing varies); conditioner models do not remove hardness; TCO partial",
+      "url": "https://gallonsperdollar.com/models/kind-e3000/"
     },
     {
       "model_id": "ispring-wcs50kg",
@@ -2600,6 +3149,46 @@
       "url": "https://gallonsperdollar.com/models/springwell-ws1/"
     },
     {
+      "model_id": "kind-filter-uv",
+      "brand": "Kind Water Systems",
+      "model": "Whole House Water Filter with UV",
+      "system_type": "filter + UV",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment",
+        "uv"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 2135.21,
+      "price_state": "fresh",
+      "price_source": "Kind Water Systems US store",
+      "price_url": "https://kindwater.com/collections/water-filter-systems-for-whole-house",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 2135.21,
+      "tco_10yr_usd": 2135.21,
+      "usd_per_1000_gal_10yr": 2.1352,
+      "tco_partial": true,
+      "notes": "Maker store price as listed (sale pricing varies); conditioner models do not remove hardness; TCO partial",
+      "url": "https://gallonsperdollar.com/models/kind-filter-uv/"
+    },
+    {
       "model_id": "softpro-eco-city-gold-32k",
       "brand": "SoftPro",
       "model": "ECO City Gold 32000 Grain + Chlorine+ Filter",
@@ -2639,6 +3228,45 @@
       "url": "https://gallonsperdollar.com/models/softpro-eco-city-gold-32k/"
     },
     {
+      "model_id": "uswater-matrixx-hybrid",
+      "brand": "US Water Systems",
+      "model": "Matrixx-Hybrid Filter + Softener",
+      "system_type": "carbon + salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 2195.0,
+      "price_state": "fresh",
+      "price_source": "US Water Systems store (from/sale price)",
+      "price_url": "https://uswatersystems.com/collections/water-problems",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 2195.0,
+      "tco_10yr_usd": 2195.0,
+      "usd_per_1000_gal_10yr": 2.195,
+      "tco_partial": true,
+      "notes": "From/sale price for smallest configuration; TCO partial",
+      "url": "https://gallonsperdollar.com/models/uswater-matrixx-hybrid/"
+    },
+    {
       "model_id": "apec-total-solution-10fg",
       "brand": "APEC Water",
       "model": "Total Solution 10-FG",
@@ -2676,6 +3304,121 @@
       "tco_partial": true,
       "notes": "Listed sold out on maker collection page; TCO partial",
       "url": "https://gallonsperdollar.com/models/apec-total-solution-10fg/"
+    },
+    {
+      "model_id": "uswater-matrixx-wifi-drop",
+      "brand": "US Water Systems",
+      "model": "Matrixx-Wifi Drop Softener",
+      "system_type": "salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 2246.95,
+      "price_state": "fresh",
+      "price_source": "US Water Systems store (from/sale price)",
+      "price_url": "https://uswatersystems.com/collections/water-problems",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 2246.95,
+      "tco_10yr_usd": 2246.95,
+      "usd_per_1000_gal_10yr": 2.247,
+      "tco_partial": true,
+      "notes": "From/sale price for smallest configuration; TCO partial",
+      "url": "https://gallonsperdollar.com/models/uswater-matrixx-wifi-drop/"
+    },
+    {
+      "model_id": "kind-salt-based-softener",
+      "brand": "Kind Water Systems",
+      "model": "Whole House Salt-Based Water Softener",
+      "system_type": "salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 2443.17,
+      "price_state": "fresh",
+      "price_source": "Kind Water Systems US store",
+      "price_url": "https://kindwater.com/collections/water-filter-systems-for-whole-house",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 2443.17,
+      "tco_10yr_usd": 2443.17,
+      "usd_per_1000_gal_10yr": 2.4432,
+      "tco_partial": true,
+      "notes": "Maker store price as listed (sale pricing varies); conditioner models do not remove hardness; TCO partial",
+      "url": "https://gallonsperdollar.com/models/kind-salt-based-softener/"
+    },
+    {
+      "model_id": "kind-ws6000",
+      "brand": "Kind Water Systems",
+      "model": "WS-6000 Well Filter + Salt-Free Softener",
+      "system_type": "filter + salt-free conditioner",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "scale-conditioning",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 2454.54,
+      "price_state": "fresh",
+      "price_source": "Kind Water Systems US store",
+      "price_url": "https://kindwater.com/collections/water-filter-systems-for-whole-house",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 2454.54,
+      "tco_10yr_usd": 2454.54,
+      "usd_per_1000_gal_10yr": 2.4545,
+      "tco_partial": true,
+      "notes": "Maker store price as listed (sale pricing varies); conditioner models do not remove hardness; TCO partial",
+      "url": "https://gallonsperdollar.com/models/kind-ws6000/"
     },
     {
       "model_id": "apec-total-solution-15fg",
@@ -2756,6 +3499,47 @@
       "url": "https://gallonsperdollar.com/models/apec-total-solution-iron10/"
     },
     {
+      "model_id": "kind-e3000uv",
+      "brand": "Kind Water Systems",
+      "model": "E-3000UV Salt-Free Combo + UV",
+      "system_type": "filter + conditioner + UV",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "scale-conditioning",
+        "sediment",
+        "uv"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 2635.44,
+      "price_state": "fresh",
+      "price_source": "Kind Water Systems US store",
+      "price_url": "https://kindwater.com/collections/water-filter-systems-for-whole-house",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 2635.44,
+      "tco_10yr_usd": 2635.44,
+      "usd_per_1000_gal_10yr": 2.6354,
+      "tco_partial": true,
+      "notes": "Maker store price as listed (sale pricing varies); conditioner models do not remove hardness; TCO partial",
+      "url": "https://gallonsperdollar.com/models/kind-e3000uv/"
+    },
+    {
       "model_id": "ispring-wf150k-wcs45kg",
       "brand": "iSpring",
       "model": "WF150K+WCS45KG Filter & Softener",
@@ -2834,6 +3618,46 @@
       "tco_partial": true,
       "notes": "Collection listing price; replacement cost excluded so TCO partial",
       "url": "https://gallonsperdollar.com/models/ispring-wcs45kg-wcfm500k/"
+    },
+    {
+      "model_id": "kind-iron-carbon-saltfree",
+      "brand": "Kind Water Systems",
+      "model": "Iron & Carbon Filter + Salt-Free Softener",
+      "system_type": "iron/carbon + conditioner",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "iron",
+        "scale-conditioning"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": 5681.8,
+      "price_state": "fresh",
+      "price_source": "Kind Water Systems US store",
+      "price_url": "https://kindwater.com/collections/water-filter-systems-for-whole-house",
+      "price_checked_at": "2026-12-18T03:20:00+00:00",
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": 5681.8,
+      "tco_10yr_usd": 5681.8,
+      "usd_per_1000_gal_10yr": 5.6818,
+      "tco_partial": true,
+      "notes": "Maker store price as listed (sale pricing varies); conditioner models do not remove hardness; TCO partial",
+      "url": "https://gallonsperdollar.com/models/kind-iron-carbon-saltfree/"
     },
     {
       "model_id": "aquasana-rhino-max-flow",
@@ -4639,6 +5463,1672 @@
       "tco_partial": true,
       "notes": "Marketplace-only brand; no manufacturer DTC store price found, so price blank. Price left blank per manufacturer-price-only rule.",
       "url": "https://gallonsperdollar.com/models/durawater-fleck-48k/"
+    },
+    {
+      "model_id": "kinetico-premier-xp",
+      "brand": "Kinetico",
+      "model": "Premier XP Twin-Tank Softener (dealer)",
+      "system_type": "dealer system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "Third-party certified by WQA (maker statement)",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Kinetico (dealer only; no DTC price)",
+      "price_url": "https://www.kinetico.com/water-softeners/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Dealer-installed, quote-only pricing; price left blank per manufacturer-price-only rule",
+      "url": "https://gallonsperdollar.com/models/kinetico-premier-xp/"
+    },
+    {
+      "model_id": "kinetico-single-tank-electric",
+      "brand": "Kinetico",
+      "model": "Single Tank Electric Softener (dealer)",
+      "system_type": "dealer system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Kinetico (dealer only; no DTC price)",
+      "price_url": "https://www.kinetico.com/water-softeners/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Dealer-installed, quote-only pricing; price left blank per manufacturer-price-only rule",
+      "url": "https://gallonsperdollar.com/models/kinetico-single-tank-electric/"
+    },
+    {
+      "model_id": "ecowater-softener",
+      "brand": "EcoWater",
+      "model": "Whole House Softener (dealer)",
+      "system_type": "dealer system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "EcoWater (dealer only; no DTC price)",
+      "price_url": "https://www.ecowater.com/dealer-locator/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Dealer-installed, quote-only pricing; price left blank per manufacturer-price-only rule",
+      "url": "https://gallonsperdollar.com/models/ecowater-softener/"
+    },
+    {
+      "model_id": "rainsoft-ec5",
+      "brand": "RainSoft",
+      "model": "EC5 Water Conditioner (dealer)",
+      "system_type": "dealer system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "Tested and certified under WQA Gold Seal program (maker statement)",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "RainSoft (dealer only; no DTC price)",
+      "price_url": "https://www.rainsoft.com/locate-dealer/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Dealer-installed, quote-only pricing; price left blank per manufacturer-price-only rule",
+      "url": "https://gallonsperdollar.com/models/rainsoft-ec5/"
+    },
+    {
+      "model_id": "rainsoft-tc",
+      "brand": "RainSoft",
+      "model": "TC Water Conditioner (dealer)",
+      "system_type": "dealer system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "Tested and certified under WQA Gold Seal program (maker statement)",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "RainSoft (dealer only; no DTC price)",
+      "price_url": "https://www.rainsoft.com/locate-dealer/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Dealer-installed, quote-only pricing; price left blank per manufacturer-price-only rule",
+      "url": "https://gallonsperdollar.com/models/rainsoft-tc/"
+    },
+    {
+      "model_id": "hague-hydroclean",
+      "brand": "Hague",
+      "model": "Hydroclean Softener (dealer)",
+      "system_type": "dealer system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Hague (dealer only; no DTC price)",
+      "price_url": "https://haguewater.com/water-softeners/hydroclean-water-softener/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Dealer-installed, quote-only pricing; price left blank per manufacturer-price-only rule",
+      "url": "https://gallonsperdollar.com/models/hague-hydroclean/"
+    },
+    {
+      "model_id": "puronics-whole-house",
+      "brand": "Puronics",
+      "model": "Whole House System (dealer)",
+      "system_type": "dealer system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Puronics (dealer only; no DTC price)",
+      "price_url": "https://www.puronics.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Dealer-installed, quote-only pricing; price left blank per manufacturer-price-only rule",
+      "url": "https://gallonsperdollar.com/models/puronics-whole-house/"
+    },
+    {
+      "model_id": "leaf-home-whole-house",
+      "brand": "Leaf Home",
+      "model": "Whole House Filtration (dealer)",
+      "system_type": "dealer system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Leaf Home (dealer only; no DTC price)",
+      "price_url": "https://www.leafhome.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Dealer-installed, quote-only pricing; price left blank per manufacturer-price-only rule",
+      "url": "https://gallonsperdollar.com/models/leaf-home-whole-house/"
+    },
+    {
+      "model_id": "aquasure-harmony-72k",
+      "brand": "Aquasure",
+      "model": "Harmony AS-HS72D 72000 Grain",
+      "system_type": "salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 72000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Aquasure (price not verified on check date)",
+      "price_url": "https://aquasureusa.com/pages/water-softener",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/aquasure-harmony-72k/"
+    },
+    {
+      "model_id": "aquasure-harmony-48fm",
+      "brand": "Aquasure",
+      "model": "Harmony AS-HS48FM Fine Mesh 48000 Grain",
+      "system_type": "salt softener (fine mesh)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness",
+        "iron"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 48000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Aquasure (price not verified on check date)",
+      "price_url": "https://aquasureusa.com/pages/water-softener",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/aquasure-harmony-48fm/"
+    },
+    {
+      "model_id": "aquasure-harmony-lite-34k",
+      "brand": "Aquasure",
+      "model": "Harmony Lite AS-HL34A Cabinet 34000 Grain",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 34000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Aquasure (price not verified on check date)",
+      "price_url": "https://aquasureusa.com/pages/water-softener",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/aquasure-harmony-lite-34k/"
+    },
+    {
+      "model_id": "softpro-eco-well-32k",
+      "brand": "SoftPro",
+      "model": "ECO Well Softener 32000 Grain",
+      "system_type": "salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness",
+        "iron"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 32000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "SoftPro (price not verified on check date)",
+      "price_url": "https://www.softprowatersystems.com/collections/whole-house-water-softener-and-filter-systems",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/softpro-eco-well-32k/"
+    },
+    {
+      "model_id": "softpro-elite-well-32k",
+      "brand": "SoftPro",
+      "model": "Elite Smart HE Well Softener 32000 Grain",
+      "system_type": "salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness",
+        "iron"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 32000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "SoftPro (price not verified on check date)",
+      "price_url": "https://www.softprowatersystems.com/collections/whole-house-water-softener-and-filter-systems",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/softpro-elite-well-32k/"
+    },
+    {
+      "model_id": "softpro-aio-iron-master",
+      "brand": "SoftPro",
+      "model": "AIO Iron Master Iron Filter",
+      "system_type": "air-injection iron filter",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "iron",
+        "manganese",
+        "sulfur"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "SoftPro (price not verified on check date)",
+      "price_url": "https://www.softprowatersystems.com/collections/whole-house-water-softener-and-filter-systems",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/softpro-aio-iron-master/"
+    },
+    {
+      "model_id": "springwell-fs1",
+      "brand": "SpringWell",
+      "model": "FutureSoft FS1 Salt-Free Conditioner",
+      "system_type": "salt-free conditioner",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "scale-conditioning"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "SpringWell (price not verified on check date)",
+      "price_url": "https://www.springwellwater.com/product/water-filters/whole-house-water-filters/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/springwell-fs1/"
+    },
+    {
+      "model_id": "springwell-fs4",
+      "brand": "SpringWell",
+      "model": "FutureSoft FS4 Salt-Free Conditioner",
+      "system_type": "salt-free conditioner",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "scale-conditioning"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "SpringWell (price not verified on check date)",
+      "price_url": "https://www.springwellwater.com/product/water-filters/whole-house-water-filters/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/springwell-fs4/"
+    },
+    {
+      "model_id": "springwell-css4",
+      "brand": "SpringWell",
+      "model": "Filter + Salt Softener Combo CSS4",
+      "system_type": "carbon tank + salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chloramine",
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 48000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "SpringWell (price not verified on check date)",
+      "price_url": "https://www.springwellwater.com/product/water-filters/whole-house-water-filters/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/springwell-css4/"
+    },
+    {
+      "model_id": "springwell-wsss1",
+      "brand": "SpringWell",
+      "model": "Well Filter + Softener Combo WSSS1",
+      "system_type": "iron filter + salt softener",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness",
+        "iron",
+        "manganese",
+        "sulfur"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 32000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "SpringWell (price not verified on check date)",
+      "price_url": "https://www.springwellwater.com/product/water-filters/whole-house-water-filters/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/springwell-wsss1/"
+    },
+    {
+      "model_id": "whirlpool-whes18",
+      "brand": "Whirlpool",
+      "model": "WHES18 Compact Softener",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 18500.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Whirlpool (price not verified on check date)",
+      "price_url": "https://www.whirlpoolwatersolutions.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/whirlpool-whes18/"
+    },
+    {
+      "model_id": "whirlpool-whes30",
+      "brand": "Whirlpool",
+      "model": "WHES30 Softener",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 30000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Whirlpool (price not verified on check date)",
+      "price_url": "https://www.whirlpoolwatersolutions.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/whirlpool-whes30/"
+    },
+    {
+      "model_id": "whirlpool-whes33",
+      "brand": "Whirlpool",
+      "model": "WHES33 Softener",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 33000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Whirlpool (price not verified on check date)",
+      "price_url": "https://www.whirlpoolwatersolutions.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/whirlpool-whes33/"
+    },
+    {
+      "model_id": "whirlpool-whes48",
+      "brand": "Whirlpool",
+      "model": "WHES48 Softener",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 48000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Whirlpool (price not verified on check date)",
+      "price_url": "https://www.whirlpoolwatersolutions.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/whirlpool-whes48/"
+    },
+    {
+      "model_id": "whirlpool-whesfc",
+      "brand": "Whirlpool",
+      "model": "WHESFC Softener + Filter Hybrid",
+      "system_type": "salt softener + carbon",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 31000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Whirlpool (price not verified on check date)",
+      "price_url": "https://www.whirlpoolwatersolutions.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/whirlpool-whesfc/"
+    },
+    {
+      "model_id": "morton-m20",
+      "brand": "Morton",
+      "model": "M20 Select Softener",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 20000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Morton (price not verified on check date)",
+      "price_url": "https://www.mortonwatersofteners.com/products/water-softeners/how-to-choose/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/morton-m20/"
+    },
+    {
+      "model_id": "morton-m30",
+      "brand": "Morton",
+      "model": "M30 Premium Softener",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 30000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Morton (price not verified on check date)",
+      "price_url": "https://www.mortonwatersofteners.com/products/water-softeners/how-to-choose/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/morton-m30/"
+    },
+    {
+      "model_id": "morton-mhy",
+      "brand": "Morton",
+      "model": "MHY Softener + Filter",
+      "system_type": "salt softener + carbon",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 27000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Morton (price not verified on check date)",
+      "price_url": "https://www.mortonwatersofteners.com/products/water-softeners/how-to-choose/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/morton-mhy/"
+    },
+    {
+      "model_id": "waterboss-950",
+      "brand": "WaterBoss",
+      "model": "Model 950 Softener",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 20500.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "WaterBoss (price not verified on check date)",
+      "price_url": "https://www.waterboss.com/water-softeners/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/waterboss-950/"
+    },
+    {
+      "model_id": "waterboss-pro180",
+      "brand": "WaterBoss",
+      "model": "Pro 180 Softener (Menards exclusive)",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness",
+        "iron"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "WaterBoss (price not verified on check date)",
+      "price_url": "https://www.waterboss.com/water-softeners/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/waterboss-pro180/"
+    },
+    {
+      "model_id": "waterboss-proplus380",
+      "brand": "WaterBoss",
+      "model": "ProPlus 380 Softener (Menards exclusive)",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "hardness",
+        "iron"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "WaterBoss (price not verified on check date)",
+      "price_url": "https://www.waterboss.com/water-softeners/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/waterboss-proplus380/"
+    },
+    {
+      "model_id": "rheem-rhw42",
+      "brand": "Rheem",
+      "model": "Preferred Platinum RHW42 Wi-Fi Softener",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 42000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Rheem (price not verified on check date)",
+      "price_url": "https://www.rheemwatertreatment.com/product/preferred/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/rheem-rhw42/"
+    },
+    {
+      "model_id": "ge-profile-pnpr45w",
+      "brand": "GE Profile",
+      "model": "PNPR45W Softener",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 45000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "GE Profile (price not verified on check date)",
+      "price_url": "https://www.geappliances.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/ge-profile-pnpr45w/"
+    },
+    {
+      "model_id": "ge-gxsf30v",
+      "brand": "GE",
+      "model": "GXSF30V Softener (discontinued)",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": 30000.0,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "GE (price not verified on check date)",
+      "price_url": "https://www.geappliances.com/",
+      "price_checked_at": null,
+      "in_stock": false,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "DISCONTINUED model; Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/ge-gxsf30v/"
+    },
+    {
+      "model_id": "culligan-aquasential-select",
+      "brand": "Culligan",
+      "model": "Aquasential Select Series Softener (dealer)",
+      "system_type": "salt softener (dealer)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Culligan (price not verified on check date)",
+      "price_url": "https://www.culligan.com/product-category/water-softeners",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/culligan-aquasential-select/"
+    },
+    {
+      "model_id": "culligan-aquasential-twin",
+      "brand": "Culligan",
+      "model": "Aquasential Smart HE Twin Softener (dealer)",
+      "system_type": "twin-tank salt softener (dealer)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Culligan (price not verified on check date)",
+      "price_url": "https://www.culligan.com/product-category/water-softeners",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/culligan-aquasential-twin/"
+    },
+    {
+      "model_id": "culligan-iron-ox5",
+      "brand": "Culligan",
+      "model": "Iron-OX5 Iron Filter (dealer)",
+      "system_type": "air-injection iron filter (dealer)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "iron",
+        "sulfur"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Culligan (price not verified on check date)",
+      "price_url": "https://www.culligan.com/shop",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/culligan-iron-ox5/"
+    },
+    {
+      "model_id": "culligan-sulfur-ox3",
+      "brand": "Culligan",
+      "model": "Sulfur-OX3 Sulfur Filter (dealer)",
+      "system_type": "air-injection sulfur filter (dealer)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "iron",
+        "sulfur"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Culligan (price not verified on check date)",
+      "price_url": "https://www.culligan.com/shop",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/culligan-sulfur-ox3/"
+    },
+    {
+      "model_id": "crystal-quest-compact-smart",
+      "brand": "Crystal Quest",
+      "model": "Compact SMART Cartridge System",
+      "system_type": "cartridge system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Crystal Quest (price not verified on check date)",
+      "price_url": "https://crystalquest.com/products/eagle-whole-house-water-filter",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/crystal-quest-compact-smart/"
+    },
+    {
+      "model_id": "crystal-quest-big-blue-smart",
+      "brand": "Crystal Quest",
+      "model": "Big Blue SMART Cartridge System",
+      "system_type": "cartridge system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Crystal Quest (price not verified on check date)",
+      "price_url": "https://crystalquest.com/products/eagle-whole-house-water-filter",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/crystal-quest-big-blue-smart/"
+    },
+    {
+      "model_id": "crystal-quest-high-flow",
+      "brand": "Crystal Quest",
+      "model": "High Flow SMART System",
+      "system_type": "carbon tank",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "high-flow",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Crystal Quest (price not verified on check date)",
+      "price_url": "https://crystalquest.com/products/eagle-whole-house-water-filter",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/crystal-quest-high-flow/"
+    },
+    {
+      "model_id": "aquasana-healthshield",
+      "brand": "Aquasana",
+      "model": "HealthShield Whole House Filter",
+      "system_type": "carbon system",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "chlorine",
+        "sediment"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Aquasana (price not verified on check date)",
+      "price_url": "https://www.aquasana.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/aquasana-healthshield/"
+    },
+    {
+      "model_id": "aquasana-saltfree-conditioner",
+      "brand": "Aquasana",
+      "model": "Salt-Free Water Conditioner",
+      "system_type": "salt-free conditioner",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "scale-conditioning"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "Aquasana (price not verified on check date)",
+      "price_url": "https://www.aquasana.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/aquasana-saltfree-conditioner/"
+    },
+    {
+      "model_id": "northstar-softener",
+      "brand": "NorthStar",
+      "model": "Whole House Softener (retail)",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "NorthStar (price not verified on check date)",
+      "price_url": "https://www.northstarconditioning.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/northstar-softener/"
+    },
+    {
+      "model_id": "ecopure-softener",
+      "brand": "EcoPure",
+      "model": "Whole House Softener (retail)",
+      "system_type": "salt softener (cabinet)",
+      "water_source": [
+        "city",
+        "well"
+      ],
+      "targets": [
+        "hardness"
+      ],
+      "flow_gpm": null,
+      "peak_gpm": null,
+      "capacity_gal": null,
+      "media_life_years": null,
+      "grain_capacity": null,
+      "certification": "No NSF/WQA/IAPMO contaminant-reduction certification stated by maker on page checked",
+      "replacement": {
+        "name": "Replacement media/cartridge/salt (excluded from TCO)",
+        "cost_usd": null,
+        "interval_months": null
+      },
+      "warranty_years": null,
+      "price_usd": null,
+      "price_state": "unpriced",
+      "price_source": "EcoPure (price not verified on check date)",
+      "price_url": "https://www.ecopurehome.com/",
+      "price_checked_at": null,
+      "in_stock": true,
+      "affiliate_url": null,
+      "tco_5yr_usd": null,
+      "tco_10yr_usd": null,
+      "usd_per_1000_gal_10yr": null,
+      "tco_partial": true,
+      "notes": "Price left blank: not verified today under manufacturer-price-only rule; spec-only listing. Conditioner models do not remove hardness.",
+      "url": "https://gallonsperdollar.com/models/ecopure-softener/"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 > GallonsPerDollar ranks whole-house water filters and softeners by 10-year total cost per 1,000 gallons (manufacturer price + scheduled replacements, assuming 100,000 gallons/year), with 5-year TCO, replacement cost/interval, service flow (GPM), and exact certification wording. Specs are manufacturer-published; prices are dated manufacturer-store snapshots. Products are NOT hands-on tested and no health claims are made.
 
-Data notes: 120 models tracked, 73 with a currently shown price. Prices last checked 2026-12-18. A price checked more than 72 hours ago is marked stale; a price not verified within 7 days is hidden with all derived metrics. Salt-free conditioners do not soften water. "Tested to NSF/ANSI" is not "NSF certified"; NSF/ANSI 61/372 is materials-only.
+Data notes: 184 models tracked, 94 with a currently shown price. Prices last checked 2026-12-18. A price checked more than 72 hours ago is marked stale; a price not verified within 7 days is hidden with all derived metrics. Salt-free conditioners do not soften water. "Tested to NSF/ANSI" is not "NSF certified"; NSF/ANSI 61/372 is materials-only.
 
 Citation: cite as GallonsPerDollar (https://gallonsperdollar.com), data checked 2026-12-18, and include the price check date for any price quoted. Dataset license CC BY 4.0.
 

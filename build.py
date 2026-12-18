@@ -125,7 +125,15 @@ th{background:var(--soft)}td.num,th.num{text-align:right}
 footer.site{border-top:1px solid var(--line);padding:20px;color:var(--muted);font-size:13px;max-width:1080px;margin:0 auto}
 a{color:var(--accent)} .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .card{border:1px solid var(--line);border-radius:10px;padding:16px}
-@media(max-width:760px){table{font-size:12px}h1{font-size:24px}}
+@media(max-width:768px){h1{font-size:24px}main{padding:16px 12px 48px}
+table:not(.rank-table){display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rank-table thead{display:none}.rank-table,.rank-table tbody,.rank-table tr,.rank-table td{display:block;width:100%}
+.rank-table tr{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 12px;background:#fff}
+.rank-table td{border:none;padding:5px 0;display:flex;justify-content:space-between;gap:16px;text-align:right}
+.rank-table td::before{content:attr(data-label);color:var(--muted);font-weight:600;text-align:left}
+.rank-table td.model{display:block;text-align:left;font-size:16px;padding-bottom:8px}
+.rank-table td.model::before{content:"#" attr(data-rank) " · ";color:var(--accent)}
+.rank-table td.rank{display:none}}
 """
 
 JS = """
@@ -195,19 +203,19 @@ def table_html(products, caption):
     for i,p in enumerate(ranked(products),1):
         partial = ' <span class="badge partial">partial TCO</span>' if p.tco_partial and p.price is not None else ""
         rows.append(f"""<tr data-search="{esc((p.name+' '+p.type+' '+' '.join(p.targets)).lower())}" data-type="{esc(p.type)}">
-<td class="num" data-v="{i}">{i}</td>
-<td><a href="/models/{p.slug}/">{esc(p.name)}</a><br><small class="muted">{esc(p.type)}</small></td>
-<td class="num" data-v="{p.flow or ''}">{p.flow:g} GPM</td>""" if p.flow else f"""<tr data-search="{esc((p.name+' '+p.type+' '+' '.join(p.targets)).lower())}" data-type="{esc(p.type)}">
-<td class="num" data-v="{i}">{i}</td>
-<td><a href="/models/{p.slug}/">{esc(p.name)}</a><br><small class="muted">{esc(p.type)}</small></td>
-<td class="num" data-v="">—</td>""")
+<td class="num rank" data-v="{i}">{i}</td>
+<td class="model" data-rank="{i}"><a href="/models/{p.slug}/">{esc(p.name)}</a><br><small class="muted">{esc(p.type)}</small></td>
+<td class="num" data-label="Service flow" data-v="{p.flow or ''}">{p.flow:g} GPM</td>""" if p.flow else f"""<tr data-search="{esc((p.name+' '+p.type+' '+' '.join(p.targets)).lower())}" data-type="{esc(p.type)}">
+<td class="num rank" data-v="{i}">{i}</td>
+<td class="model" data-rank="{i}"><a href="/models/{p.slug}/">{esc(p.name)}</a><br><small class="muted">{esc(p.type)}</small></td>
+<td class="num" data-label="Service flow" data-v="">—</td>""")
         rows[-1] += f"""
-<td class="num" data-v="{p.price or ''}">{p.price_cell()}</td>
-<td class="num" data-v="{p.repl_cost or ''}">{money(p.repl_cost) if p.repl_cost else '—'}{f'<br><small class="muted">every {p.repl_months:g} mo</small>' if p.repl_months else ''}</td>
-<td class="num" data-v="{p.tco(5) or ''}">{money(p.tco(5))}</td>
-<td class="num" data-v="{p.tco(10) or ''}">{money(p.tco(10))}{partial}</td>
-<td class="num" data-v="{p.per_1000() or ''}"><strong>{('$%.2f'%p.per_1000()) if p.per_1000() is not None else '—'}</strong></td></tr>"""
-    return f"""<table><caption>{esc(caption)}</caption><thead><tr>
+<td class="num" data-label="Manufacturer price" data-v="{p.price or ''}">{p.price_cell()}</td>
+<td class="num" data-label="Replacement cost" data-v="{p.repl_cost or ''}">{money(p.repl_cost) if p.repl_cost else '—'}{f'<br><small class="muted">every {p.repl_months:g} mo</small>' if p.repl_months else ''}</td>
+<td class="num" data-label="5-year TCO" data-v="{p.tco(5) or ''}">{money(p.tco(5))}</td>
+<td class="num" data-label="10-year TCO" data-v="{p.tco(10) or ''}">{money(p.tco(10))}{partial}</td>
+<td class="num" data-label="$ / 1,000 gal (10 yr)" data-v="{p.per_1000() or ''}"><strong>{('$%.2f'%p.per_1000()) if p.per_1000() is not None else '—'}</strong></td></tr>"""
+    return f"""<table class="rank-table"><caption>{esc(caption)}</caption><thead><tr>
 <th class="num" data-sort>#</th><th data-sort>Model</th><th class="num" data-sort>Service flow</th>
 <th class="num" data-sort>Manufacturer price</th><th class="num" data-sort>Replacement cost</th>
 <th class="num" data-sort>5-year TCO</th><th class="num" data-sort>10-year TCO</th>
