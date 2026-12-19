@@ -1,0 +1,4 @@
+model_id,region,currency,price,price_source,price_url,price_checked_at,in_stock,affiliate_url,awin_mid,local_model_name,spec_note,notes
+fixture-a,us,USD,1000,Fixture store,https://example.com/alpha,2026-12-17T00:00:00Z,true,,,,,
+fixture-b,us,USD,500,Fixture store,https://example.com/beta,2026-12-17T00:00:00Z,true,,,,,
+fixture-c,us,USD,1500,Fixture store,https://example.com/gamma,2026-12-01T00:00:00Z,true,,,,,

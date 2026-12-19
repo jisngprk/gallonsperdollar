@@ -1,100 +1,100 @@
-model_id,price_usd,price_source,price_url,checked_at
-aquasana-rhino,999,Aquasana US store (sale price read 2026-12-13),https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-12-13T00:00:00Z
-aquasana-rhino-max-flow,1399,Aquasana US store (sale price read 2026-11-11),https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-11-11T00:00:00Z
-aquasana-rhino-chloramines,1399,Aquasana US store (sale price read 2026-11-11),https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-11-11T00:00:00Z
-aquasana-rhino-chloramines-max-flow,1749,Aquasana US store (sale price read 2026-11-11),https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-11-11T00:00:00Z
-aquasana-rhino-well-uv,1749,Aquasana US store (sale price read 2026-11-11),https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-11-11T00:00:00Z
-aquasana-rhino-saltfree-uv-bypass,2156.80,Aquasana US store,https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-12-18T00:26:00Z
-aquasana-simplysoft-40k,849,Aquasana US store (sale price read 2026-10-13),https://www.aquasana.com/,2026-10-13T00:00:00Z
-springwell-cf1,1092,SpringWell US store (sale price read 2026-12-13),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-13T00:00:00Z
-springwell-cf4,1218,SpringWell US store (sale price read 2026-12-13),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-13T00:00:00Z
-springwell-cf-plus,2016,SpringWell US store (sale price read 2026-12-13),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-13T00:00:00Z
-springwell-ss1,1512,SpringWell US store (starting price read 2026-12-14),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-14T00:00:00Z
-springwell-ws1,2100,SpringWell US store (starting price read 2026-12-14),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-14T00:00:00Z
-springwell-css1,2152,SpringWell US store (combo starting price on CF page),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-18T00:26:00Z
-ispring-wgb32b,516.99,iSpring US store,https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems,2026-12-18T00:26:00Z
-ispring-wgb32bm,535.99,iSpring US store,https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems,2026-12-18T00:26:00Z
-ispring-wgb32b-pb,560.99,iSpring US store,https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems,2026-12-18T00:26:00Z
-ispring-wgb32b-ksnc,639.99,iSpring US store,https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems,2026-12-18T00:26:00Z
-ispring-wcs45kg,1558.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T00:26:00Z
-ispring-wcstb45kg,699.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T00:26:00Z
-ispring-wds150k,362.99,iSpring US store (collection listing read 2026-12-17),https://www.ispringfilter.com/collections/softener-descaler,2026-12-17T00:00:00Z
-express-essential,497.99,Express Water US store,https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
-express-anti-scale,527.99,Express Water US store,https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
-express-heavy-metals,547.99,Express Water US store,https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
-express-iron-manganese,547.99,Express Water US store,https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
-express-ultimate,597.99,Express Water US store,https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
-express-1-stage,142.99,Express Water US store (from price),https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
-homemaster-hmf2smgcc,379.95,The Perfect Water (Home Master manufacturer store),https://www.theperfectwater.com/whole-house-2-stage-water-filtration-system-with-multi-gradient-sediment-and-kdf85-catalytic-carbon.html,2026-12-17T00:00:00Z
-homemaster-hmf2smgcc55,479.95,The Perfect Water (Home Master manufacturer store),https://www.theperfectwater.com/all-products?contaminants_filtered=5967%2C5942%2C5966&price=0.00-1000.00,2026-12-17T00:00:00Z
-apec-wts-max-10,999.99,APEC Water US store,https://www.apecwater.com/products/chlorine-chloramine-water-filter-10,2026-12-17T00:00:00Z
-apec-wts-max-15,1159.99,APEC Water US store,https://www.apecwater.com/collections/single-tank-systems,2026-12-17T00:00:00Z
-apec-wts-max-20,1599.99,APEC Water US store,https://www.apecwater.com/products/wts-max-20,2026-12-17T00:00:00Z
-aquasure-fortitude-pro-600,699.99,Aquasure US store,https://aquasureusa.com/pages/water-treatment,2026-12-18T03:14:00Z
-aquasure-fortitude-pro-1000,799.99,Aquasure US store,https://aquasureusa.com/pages/water-treatment,2026-12-18T03:14:00Z
-aquasure-fortitude-pro-1500,899.99,Aquasure US store,https://aquasureusa.com/pages/water-treatment,2026-12-18T03:14:00Z
-aquasure-fortitude-pro-1500p,949.99,Aquasure US store,https://aquasureusa.com/pages/water-treatment,2026-12-18T03:14:00Z
-aquasure-harmony-32k,539.99,Aquasure US store,https://aquasureusa.com/pages/water-softener,2026-12-18T03:14:00Z
-aquasure-harmony-48k,629.99,Aquasure US store,https://aquasureusa.com/pages/water-softener,2026-12-18T03:14:00Z
-aquasure-harmony-64k,749.99,Aquasure US store,https://aquasureusa.com/pages/water-softener,2026-12-18T03:14:00Z
-aquasure-harmony-32k-prefilter,629.99,Aquasure US store,https://aquasureusa.com/products/aquasure-water-softener-w-aquatrol-digital-head-and-10-sediment-dual-purpose-whole-house-water-filter-32-000-grains,2026-12-18T03:14:00Z
-aquasure-signature-64k-uv-ro,1299.99,Aquasure US store,https://aquasureusa.com/products/signature-series-64-000-grains-water-softener-with-12-gpm-quantum-uv-deactivator-and-75-gpd-reverse-osmosis-ro-system-1,2026-12-18T03:14:00Z
-aquasure-signature-32k-uv-ro,1049.99,Aquasure US store,https://aquasureusa.com/products/signature-series-32-000-grains-water-softener-with-8-gpm-quantum-uv-deactivator-and-75-gpd-reverse-osmosis-ro-system-1,2026-12-18T03:14:00Z
-softpro-eco-city-32k,967,SoftPro US store (softener-only variant),https://www.softprowatersystems.com/products/softpro-eco-water-softener,2026-12-18T03:14:00Z
-softpro-eco-city-48k,1117,SoftPro US store (softener-only variant),https://www.softprowatersystems.com/products/softpro-eco-water-softener,2026-12-18T03:14:00Z
-softpro-eco-city-64k,1447,SoftPro US store (softener-only variant),https://www.softprowatersystems.com/products/softpro-eco-water-softener,2026-12-18T03:14:00Z
-softpro-eco-city-gold-32k,2167,SoftPro US store (Gold variant),https://www.softprowatersystems.com/products/softpro-eco-water-softener,2026-12-18T03:14:00Z
-softpro-elite-city-32k,1367,SoftPro US store,https://www.softprowatersystems.com/products/softpro-elite-water-softener,2026-12-18T03:14:00Z
-softpro-elite-city-48k,1457,SoftPro US store,https://www.softprowatersystems.com/products/softpro-elite-water-softener,2026-12-18T03:14:00Z
-softpro-elite-city-64k,1587,SoftPro US store,https://www.softprowatersystems.com/products/softpro-elite-water-softener,2026-12-18T03:14:00Z
-softpro-chlorine-plus,1097,SoftPro US store,https://www.softprowatersystems.com/products/whole-house-upflow-catalytic-carbon-filter,2026-12-18T03:14:00Z
-softpro-super-filter,1267,SoftPro US store,https://www.softprowatersystems.com/products/whole-house-upflow-catalytic-bone-char-carbon-water-filter,2026-12-18T03:14:00Z
-softpro-well-carbon,1310,SoftPro US store,https://www.softprowatersystems.com/products/softpro-whole-house-carbon-filter-well-water,2026-12-18T03:14:00Z
-crystal-quest-softener-filter,1531,Crystal Quest US store,https://crystalquest.com/collections/water-softeners/products/whole-house-water-softener,2026-12-18T03:14:00Z
-crystal-quest-eagle,2000,Crystal Quest US store,https://crystalquest.com/products/eagle-whole-house-water-filter,2026-12-18T03:14:00Z
-afw-64k-10,1055,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
-afw-80k-10,1234,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
-afw-40k-08,899,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
-afw-city-pro-48k,1115,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
-afw-city-pro-64k,1239,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
-afw-iron-pro-96k,2049,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
-afw-digital-carbon-20,1135,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
-tier1-select-saltfree-450k,889.94,DiscountFilterStore (Tier1 brand store),https://www.discountfilterstore.com/collections/whole-home-solutions-by-tier1/products/tier1-salt-free-conditioner-bundle-with-chloramine-filtration-tac-scale-prevention-plus-450-000-gallons-of-enhanced-performance-for-clean-fresh-water,2026-12-18T03:14:00Z
-tier1-32k-chloramine-bundle,541.8,DiscountFilterStore (Tier1 brand store),https://www.discountfilterstore.com/products/tier1-32-000-grain-water-softener-chloramine-reduction-bundle-water-softener-plus-300-000-gallons-of-enhanced-performance-for-clean-fresh-water,2026-12-18T03:14:00Z
-tier1-everyday-24k,386.53,DiscountFilterStore (Tier1 brand store),https://www.discountfilterstore.com/collections/whole-home-solutions-by-tier1/products/tier1-ws-165-124-cpt-softener-everday-series,2026-12-18T03:14:00Z
-genesis-duo-platinum,1827,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/genesis-2-duo-platinum-water-softener-whole-house-filtration-kdf,2026-12-18T03:14:00Z
-genesis-optima,779,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/promo-genesis-upflow-non-gen2/genesis-optima-whole-house-water-filter/,2026-12-18T03:14:00Z
-genesis-iron-pro-max,1409,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/water-softeners/genesis-2-iron-pro-max-all-in-one-water-softener-iron-filter/,2026-12-18T03:14:00Z
-genesis-ozone-iron,1507,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/iron-filtration/genesis-ozone-chemical-free-iron-and-hydrogen-sulfide-filter-with-bacterial-control/,2026-12-18T03:14:00Z
-genesis-select,1034,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/internal/rake-in-the-savings/genesis-select-1-water-softener/,2026-12-18T03:14:00Z
-genesis-premier-upflow,1487,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/water-softeners/genesis-2-premier-upflow-high-efficiency-1-25-water-softener/,2026-12-18T03:14:00Z
-ispring-wcs50kg,1806.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
-ispring-wgb32bcpb-uv,929.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
-ispring-wsp50arj-wgb32b,947.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
-ispring-wf150k-wcs45kg,3445.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
-ispring-wcs45kg-wcfm500k,4051.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
-ispring-wgb32b-kds,629.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
-apec-total-solution-10fg,2199.95,APEC Water US store,https://www.apecwater.com/collections/total-solution-systems-all,2026-12-18T03:14:00Z
-apec-total-solution-15fg,2549.95,APEC Water US store,https://www.apecwater.com/collections/total-solution-systems-all,2026-12-18T03:14:00Z
-apec-total-solution-iron10,2599.95,APEC Water US store,https://www.apecwater.com/collections/total-solution-systems-all,2026-12-18T03:14:00Z
-kind-e1000,999.98,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
-kind-e3000,1727.26,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
-kind-e3000uv,2635.44,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
-kind-ws6000,2454.54,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
-kind-salt-based-softener,2443.17,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
-kind-backwashing-carbon,1590.89,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
-kind-iron-carbon-saltfree,5681.8,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
-kind-filter-uv,2135.21,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
-uswater-matrixx,1466.95,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
-uswater-flexx-hd,1179.95,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
-uswater-magna-compact,1062.95,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
-uswater-bodyguard,1095,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
-uswater-bodyguard-plus,1330.95,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
-uswater-magna-2000,499,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
-uswater-matrixx-hybrid,2195,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
-uswater-matrixx-wifi-drop,2246.95,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
-waterdrop-whf3t-pg,269.99,Waterdrop US store (sale price),https://www.waterdropfilter.com/products/whole-house-water-filter-for-tap-water-wd-whf3t-pg,2026-12-18T03:20:00Z
-waterdrop-whf3t-fg,329.99,Waterdrop US store (sale price),https://www.waterdropfilter.com/products/whole-house-water-filter-for-tap-water-wd-whf3t-pg,2026-12-18T03:20:00Z
-waterdrop-whf21-pg,119.99,Waterdrop US store (sale price),https://www.waterdropfilter.com/collections/whole-house-water-filters/products/waterdrop-whf21-pg-5-micron-2-stage-wholehouse-water-filtration-system/,2026-12-18T03:20:00Z
-waterdrop-whf21-fg,154.99,Waterdrop US store (sale price),https://www.waterdropfilter.com/collections/whole-house-water-filters/products/whole-house-water-filter-wd-whf21-fg,2026-12-18T03:20:00Z
-waterdrop-whf3e-skh,529.99,Waterdrop US store (sale price),https://www.waterdropfilter.com/products/whole-house-water-filter-whf3e-skh,2026-12-18T03:20:00Z
+model_id,region,currency,price,price_source,price_url,checked_at
+aquasana-rhino,us,USD,999,Aquasana US store (sale price read 2026-12-13),https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-12-13T00:00:00Z
+aquasana-rhino-max-flow,us,USD,1399,Aquasana US store (sale price read 2026-11-11),https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-11-11T00:00:00Z
+aquasana-rhino-chloramines,us,USD,1399,Aquasana US store (sale price read 2026-11-11),https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-11-11T00:00:00Z
+aquasana-rhino-chloramines-max-flow,us,USD,1749,Aquasana US store (sale price read 2026-11-11),https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-11-11T00:00:00Z
+aquasana-rhino-well-uv,us,USD,1749,Aquasana US store (sale price read 2026-11-11),https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-11-11T00:00:00Z
+aquasana-rhino-saltfree-uv-bypass,us,USD,2156.80,Aquasana US store,https://www.aquasana.com/whole-house-water-filters/rhino/salt-free-water-conditioner/uv-filter/probypass-100403384.html,2026-12-18T00:26:00Z
+aquasana-simplysoft-40k,us,USD,849,Aquasana US store (sale price read 2026-10-13),https://www.aquasana.com/,2026-10-13T00:00:00Z
+springwell-cf1,us,USD,1092,SpringWell US store (sale price read 2026-12-13),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-13T00:00:00Z
+springwell-cf4,us,USD,1218,SpringWell US store (sale price read 2026-12-13),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-13T00:00:00Z
+springwell-cf-plus,us,USD,2016,SpringWell US store (sale price read 2026-12-13),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-13T00:00:00Z
+springwell-ss1,us,USD,1512,SpringWell US store (starting price read 2026-12-14),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-14T00:00:00Z
+springwell-ws1,us,USD,2100,SpringWell US store (starting price read 2026-12-14),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-14T00:00:00Z
+springwell-css1,us,USD,2152,SpringWell US store (combo starting price on CF page),https://www.springwellwater.com/product/water-filters/whole-house-water-filters/,2026-12-18T00:26:00Z
+ispring-wgb32b,us,USD,516.99,iSpring US store,https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems,2026-12-18T00:26:00Z
+ispring-wgb32bm,us,USD,535.99,iSpring US store,https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems,2026-12-18T00:26:00Z
+ispring-wgb32b-pb,us,USD,560.99,iSpring US store,https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems,2026-12-18T00:26:00Z
+ispring-wgb32b-ksnc,us,USD,639.99,iSpring US store,https://abc.ispringfilter.com/3-stage-20-x-45-whole-house-systems,2026-12-18T00:26:00Z
+ispring-wcs45kg,us,USD,1558.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T00:26:00Z
+ispring-wcstb45kg,us,USD,699.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T00:26:00Z
+ispring-wds150k,us,USD,362.99,iSpring US store (collection listing read 2026-12-17),https://www.ispringfilter.com/collections/softener-descaler,2026-12-17T00:00:00Z
+express-essential,us,USD,497.99,Express Water US store,https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
+express-anti-scale,us,USD,527.99,Express Water US store,https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
+express-heavy-metals,us,USD,547.99,Express Water US store,https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
+express-iron-manganese,us,USD,547.99,Express Water US store,https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
+express-ultimate,us,USD,597.99,Express Water US store,https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
+express-1-stage,us,USD,142.99,Express Water US store (from price),https://www.expresswater.com/pages/whole-house-systems,2026-12-18T00:26:00Z
+homemaster-hmf2smgcc,us,USD,379.95,The Perfect Water (Home Master manufacturer store),https://www.theperfectwater.com/whole-house-2-stage-water-filtration-system-with-multi-gradient-sediment-and-kdf85-catalytic-carbon.html,2026-12-17T00:00:00Z
+homemaster-hmf2smgcc55,us,USD,479.95,The Perfect Water (Home Master manufacturer store),https://www.theperfectwater.com/all-products?contaminants_filtered=5967%2C5942%2C5966&price=0.00-1000.00,2026-12-17T00:00:00Z
+apec-wts-max-10,us,USD,999.99,APEC Water US store,https://www.apecwater.com/products/chlorine-chloramine-water-filter-10,2026-12-17T00:00:00Z
+apec-wts-max-15,us,USD,1159.99,APEC Water US store,https://www.apecwater.com/collections/single-tank-systems,2026-12-17T00:00:00Z
+apec-wts-max-20,us,USD,1599.99,APEC Water US store,https://www.apecwater.com/products/wts-max-20,2026-12-17T00:00:00Z
+aquasure-fortitude-pro-600,us,USD,699.99,Aquasure US store,https://aquasureusa.com/pages/water-treatment,2026-12-18T03:14:00Z
+aquasure-fortitude-pro-1000,us,USD,799.99,Aquasure US store,https://aquasureusa.com/pages/water-treatment,2026-12-18T03:14:00Z
+aquasure-fortitude-pro-1500,us,USD,899.99,Aquasure US store,https://aquasureusa.com/pages/water-treatment,2026-12-18T03:14:00Z
+aquasure-fortitude-pro-1500p,us,USD,949.99,Aquasure US store,https://aquasureusa.com/pages/water-treatment,2026-12-18T03:14:00Z
+aquasure-harmony-32k,us,USD,539.99,Aquasure US store,https://aquasureusa.com/pages/water-softener,2026-12-18T03:14:00Z
+aquasure-harmony-48k,us,USD,629.99,Aquasure US store,https://aquasureusa.com/pages/water-softener,2026-12-18T03:14:00Z
+aquasure-harmony-64k,us,USD,749.99,Aquasure US store,https://aquasureusa.com/pages/water-softener,2026-12-18T03:14:00Z
+aquasure-harmony-32k-prefilter,us,USD,629.99,Aquasure US store,https://aquasureusa.com/products/aquasure-water-softener-w-aquatrol-digital-head-and-10-sediment-dual-purpose-whole-house-water-filter-32-000-grains,2026-12-18T03:14:00Z
+aquasure-signature-64k-uv-ro,us,USD,1299.99,Aquasure US store,https://aquasureusa.com/products/signature-series-64-000-grains-water-softener-with-12-gpm-quantum-uv-deactivator-and-75-gpd-reverse-osmosis-ro-system-1,2026-12-18T03:14:00Z
+aquasure-signature-32k-uv-ro,us,USD,1049.99,Aquasure US store,https://aquasureusa.com/products/signature-series-32-000-grains-water-softener-with-8-gpm-quantum-uv-deactivator-and-75-gpd-reverse-osmosis-ro-system-1,2026-12-18T03:14:00Z
+softpro-eco-city-32k,us,USD,967,SoftPro US store (softener-only variant),https://www.softprowatersystems.com/products/softpro-eco-water-softener,2026-12-18T03:14:00Z
+softpro-eco-city-48k,us,USD,1117,SoftPro US store (softener-only variant),https://www.softprowatersystems.com/products/softpro-eco-water-softener,2026-12-18T03:14:00Z
+softpro-eco-city-64k,us,USD,1447,SoftPro US store (softener-only variant),https://www.softprowatersystems.com/products/softpro-eco-water-softener,2026-12-18T03:14:00Z
+softpro-eco-city-gold-32k,us,USD,2167,SoftPro US store (Gold variant),https://www.softprowatersystems.com/products/softpro-eco-water-softener,2026-12-18T03:14:00Z
+softpro-elite-city-32k,us,USD,1367,SoftPro US store,https://www.softprowatersystems.com/products/softpro-elite-water-softener,2026-12-18T03:14:00Z
+softpro-elite-city-48k,us,USD,1457,SoftPro US store,https://www.softprowatersystems.com/products/softpro-elite-water-softener,2026-12-18T03:14:00Z
+softpro-elite-city-64k,us,USD,1587,SoftPro US store,https://www.softprowatersystems.com/products/softpro-elite-water-softener,2026-12-18T03:14:00Z
+softpro-chlorine-plus,us,USD,1097,SoftPro US store,https://www.softprowatersystems.com/products/whole-house-upflow-catalytic-carbon-filter,2026-12-18T03:14:00Z
+softpro-super-filter,us,USD,1267,SoftPro US store,https://www.softprowatersystems.com/products/whole-house-upflow-catalytic-bone-char-carbon-water-filter,2026-12-18T03:14:00Z
+softpro-well-carbon,us,USD,1310,SoftPro US store,https://www.softprowatersystems.com/products/softpro-whole-house-carbon-filter-well-water,2026-12-18T03:14:00Z
+crystal-quest-softener-filter,us,USD,1531,Crystal Quest US store,https://crystalquest.com/collections/water-softeners/products/whole-house-water-softener,2026-12-18T03:14:00Z
+crystal-quest-eagle,us,USD,2000,Crystal Quest US store,https://crystalquest.com/products/eagle-whole-house-water-filter,2026-12-18T03:14:00Z
+afw-64k-10,us,USD,1055,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
+afw-80k-10,us,USD,1234,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
+afw-40k-08,us,USD,899,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
+afw-city-pro-48k,us,USD,1115,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
+afw-city-pro-64k,us,USD,1239,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
+afw-iron-pro-96k,us,USD,2049,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
+afw-digital-carbon-20,us,USD,1135,AFWFilters store (sale price),https://store.afwfilters.com/brands/afwfilters.html?page=20,2026-12-18T03:14:00Z
+tier1-select-saltfree-450k,us,USD,889.94,DiscountFilterStore (Tier1 brand store),https://www.discountfilterstore.com/collections/whole-home-solutions-by-tier1/products/tier1-salt-free-conditioner-bundle-with-chloramine-filtration-tac-scale-prevention-plus-450-000-gallons-of-enhanced-performance-for-clean-fresh-water,2026-12-18T03:14:00Z
+tier1-32k-chloramine-bundle,us,USD,541.8,DiscountFilterStore (Tier1 brand store),https://www.discountfilterstore.com/products/tier1-32-000-grain-water-softener-chloramine-reduction-bundle-water-softener-plus-300-000-gallons-of-enhanced-performance-for-clean-fresh-water,2026-12-18T03:14:00Z
+tier1-everyday-24k,us,USD,386.53,DiscountFilterStore (Tier1 brand store),https://www.discountfilterstore.com/collections/whole-home-solutions-by-tier1/products/tier1-ws-165-124-cpt-softener-everday-series,2026-12-18T03:14:00Z
+genesis-duo-platinum,us,USD,1827,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/genesis-2-duo-platinum-water-softener-whole-house-filtration-kdf,2026-12-18T03:14:00Z
+genesis-optima,us,USD,779,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/promo-genesis-upflow-non-gen2/genesis-optima-whole-house-water-filter/,2026-12-18T03:14:00Z
+genesis-iron-pro-max,us,USD,1409,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/water-softeners/genesis-2-iron-pro-max-all-in-one-water-softener-iron-filter/,2026-12-18T03:14:00Z
+genesis-ozone-iron,us,USD,1507,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/iron-filtration/genesis-ozone-chemical-free-iron-and-hydrogen-sulfide-filter-with-bacterial-control/,2026-12-18T03:14:00Z
+genesis-select,us,USD,1034,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/internal/rake-in-the-savings/genesis-select-1-water-softener/,2026-12-18T03:14:00Z
+genesis-premier-upflow,us,USD,1487,"Discount Water Softeners (Genesis exclusive store, sale/starting price)",https://www.discountwatersofteners.com/water-softeners/genesis-2-premier-upflow-high-efficiency-1-25-water-softener/,2026-12-18T03:14:00Z
+ispring-wcs50kg,us,USD,1806.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
+ispring-wgb32bcpb-uv,us,USD,929.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
+ispring-wsp50arj-wgb32b,us,USD,947.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
+ispring-wf150k-wcs45kg,us,USD,3445.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
+ispring-wcs45kg-wcfm500k,us,USD,4051.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
+ispring-wgb32b-kds,us,USD,629.99,iSpring US store,https://www.ispringfilter.com/collections/whole-house,2026-12-18T03:14:00Z
+apec-total-solution-10fg,us,USD,2199.95,APEC Water US store,https://www.apecwater.com/collections/total-solution-systems-all,2026-12-18T03:14:00Z
+apec-total-solution-15fg,us,USD,2549.95,APEC Water US store,https://www.apecwater.com/collections/total-solution-systems-all,2026-12-18T03:14:00Z
+apec-total-solution-iron10,us,USD,2599.95,APEC Water US store,https://www.apecwater.com/collections/total-solution-systems-all,2026-12-18T03:14:00Z
+kind-e1000,us,USD,999.98,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
+kind-e3000,us,USD,1727.26,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
+kind-e3000uv,us,USD,2635.44,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
+kind-ws6000,us,USD,2454.54,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
+kind-salt-based-softener,us,USD,2443.17,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
+kind-backwashing-carbon,us,USD,1590.89,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
+kind-iron-carbon-saltfree,us,USD,5681.8,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
+kind-filter-uv,us,USD,2135.21,Kind Water Systems US store,https://kindwater.com/collections/water-filter-systems-for-whole-house,2026-12-18T03:20:00Z
+uswater-matrixx,us,USD,1466.95,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
+uswater-flexx-hd,us,USD,1179.95,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
+uswater-magna-compact,us,USD,1062.95,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
+uswater-bodyguard,us,USD,1095,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
+uswater-bodyguard-plus,us,USD,1330.95,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
+uswater-magna-2000,us,USD,499,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
+uswater-matrixx-hybrid,us,USD,2195,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
+uswater-matrixx-wifi-drop,us,USD,2246.95,US Water Systems store (from/sale price),https://uswatersystems.com/collections/water-problems,2026-12-18T03:20:00Z
+waterdrop-whf3t-pg,us,USD,269.99,Waterdrop US store (sale price),https://www.waterdropfilter.com/products/whole-house-water-filter-for-tap-water-wd-whf3t-pg,2026-12-18T03:20:00Z
+waterdrop-whf3t-fg,us,USD,329.99,Waterdrop US store (sale price),https://www.waterdropfilter.com/products/whole-house-water-filter-for-tap-water-wd-whf3t-pg,2026-12-18T03:20:00Z
+waterdrop-whf21-pg,us,USD,119.99,Waterdrop US store (sale price),https://www.waterdropfilter.com/collections/whole-house-water-filters/products/waterdrop-whf21-pg-5-micron-2-stage-wholehouse-water-filtration-system/,2026-12-18T03:20:00Z
+waterdrop-whf21-fg,us,USD,154.99,Waterdrop US store (sale price),https://www.waterdropfilter.com/collections/whole-house-water-filters/products/whole-house-water-filter-wd-whf21-fg,2026-12-18T03:20:00Z
+waterdrop-whf3e-skh,us,USD,529.99,Waterdrop US store (sale price),https://www.waterdropfilter.com/products/whole-house-water-filter-whf3e-skh,2026-12-18T03:20:00Z

@@ -1,4 +1,4 @@
-model_id,brand,model,system_type,water_source,targets,flow_gpm,peak_gpm,capacity_gal,media_life_years,grain_capacity,certification,replacement_name,replacement_cost_usd,replacement_interval_months,warranty_years,price_usd,price_source,price_url,price_checked_at,in_stock,affiliate_url,notes
-fixture-a,FixtureBrand,Alpha Tank,carbon tank,city,chlorine,9,,1000000,10,,Tested to NSF/ANSI 42 (fixture),Sediment filter,20,6,10,1000,Fixture store,https://example.com/alpha,2026-12-17T00:00:00Z,true,,Fixture row
-fixture-b,FixtureBrand,Beta Cartridge,cartridge 3-stage,well,iron;sediment,15,,100000,1,,Not certified (fixture),Cartridge set,100,12,1,500,Fixture store,https://example.com/beta,2026-12-17T00:00:00Z,true,,Fixture row
-fixture-c,FixtureBrand,Gamma Softener,salt softener,city,hardness,11,,, ,32000,NSF/ANSI 44 (fixture),Salt excluded,,,5,1500,Fixture store,https://example.com/gamma,2026-12-01T00:00:00Z,true,,Fixture stale price row
+model_id,brand,model,system_type,water_source,targets,flow_gpm,peak_gpm,capacity_gal,media_life_years,grain_capacity,certification,replacement_name,replacement_cost_usd,replacement_interval_months,warranty_years,notes
+fixture-a,FixtureBrand,Alpha Tank,carbon tank,city,chlorine,9,,1000000,10,,Tested to NSF/ANSI 42 (fixture),Sediment filter,20,6,10,Fixture row
+fixture-b,FixtureBrand,Beta Cartridge,cartridge 3-stage,well,iron;sediment,15,,100000,1,,Not certified (fixture),Cartridge set,100,12,1,Fixture row
+fixture-c,FixtureBrand,Gamma Softener,salt softener,city,hardness,11,,, ,32000,NSF/ANSI 44 (fixture),Salt excluded,,,5,Fixture stale price row
