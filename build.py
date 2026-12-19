@@ -224,13 +224,8 @@ def table_html(products, caption):
 def itemlist_ld(products, name, path):
     items=[]
     for i,p in enumerate(ranked(products),1):
-        item={"@type":"Product","name":p.name,"brand":{"@type":"Brand","name":p.brand},
-              "category":p.type,"url":f"{BASE_URL}/models/{p.slug}/"}
-        if p.price is not None:
-            item["offers"]={"@type":"Offer","price":p.price,"priceCurrency":"USD",
-                "availability":"https://schema.org/InStock" if p.in_stock else "https://schema.org/OutOfStock",
-                "url":p.price_url}
-        items.append({"@type":"ListItem","position":i,"item":item})
+        items.append({"@type":"ListItem","position":i,"name":p.name,
+                      "url":f"{BASE_URL}/models/{p.slug}/"})
     return {"@context":"https://schema.org","@type":"ItemList","name":name,"url":BASE_URL+path,"itemListElement":items}
 
 def main():
@@ -332,7 +327,7 @@ at {GAL_PER_YEAR:,} gallons/year.{' <span class="badge partial">partial TCO</spa
 <p class="muted">{HONESTY}</p>{faq_html(mfaqs)}"""
         pages[f"/models/{p.slug}/"]=page(f"{p.name} Cost per 1,000 Gallons & 10-Year TCO | GallonsPerDollar",
             f"{p.name}: manufacturer price, replacement cost and interval, flow, certification wording, and 5/10-year total cost per 1,000 gallons.",
-            f"/models/{p.slug}/",body,[prod_ld,faq_ld(mfaqs),breadcrumb([("Home","/"),(p.name,f"/models/{p.slug}/")])])
+            f"/models/{p.slug}/",body,([prod_ld] if p.price is not None else [])+[faq_ld(mfaqs),breadcrumb([("Home","/"),(p.name,f"/models/{p.slug}/")])])
 
     # ---- use cases
     for u in USE_CASES:
